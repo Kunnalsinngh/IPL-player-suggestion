@@ -1,0 +1,630 @@
+Players,Team,Type,Sold,Best_Match,Match_Score,Player_Name,Year,Matches_Batted,Not_Outs,Runs_Scored,Highest_Score,Batting_Average,Balls_Faced,Batting_Strike_Rate,Centuries,Half_Centuries,Fours,Sixes,Catches_Taken,Stumpings,Matches_Bowled,Balls_Bowled,Runs_Conceded,Wickets_Taken,Best_Bowling_Match,Bowling_Average,Economy_Rate,Bowling_Strike_Rate,Four_Wicket_Hauls,Five_Wicket_Hauls,Base_numeric,Sold_numeric,Predicted_Price
+virat kohli,8,1,21.0,virat kohli,100.0,virat kohli,2024.0,2,0,98,77,49,69,142.03,0,1,11,3,2,0,2,0,0,0,0,0,0,0,0,0,0.734648370497427,21.0,21.684
+rajat patidar,8,1,11.0,rajat patidar,100.0,rajat patidar,2024.0,2,0,18,18,9,21,85.71,0,0,1,1,2,0,2,0,0,0,0,0,0,0,0,0,0.734648370497427,11.0,11.013333333333334
+yash dayal,8,2,5.0,yash dayal,100.0,yash dayal,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,42,51,2,1/23,25.5,7.29,21,0,0,0.734648370497427,5.0,5.249280701754397
+jasprit bumrah,6,2,18.0,jasprit bumrah,100.0,jasprit bumrah,2024.0,1,1,1,1*,0,1,100,0,0,0,0,0,0,1,24,14,3,3/14,4.67,3.5,8,0,0,0.734648370497427,18.0,18.006
+suryakumar yadav,6,1,16.35,suryakumar yadav,100.0,suryakumar yadav,2023.0,16,2,605,103*,43.21,334,181.14,1,5,65,28,6,0,16,0,0,0,0,0,0,0,0,0,0.734648370497427,16.35,16.561666666666696
+hardik pandya,6,0,16.35,hardik pandya,100.0,hardik pandya,2024.0,1,0,11,11,11,4,275,0,0,1,1,1,0,1,18,30,0,0/30,0,10.00,0,0,0,0.734648370497427,16.35,16.366833333333354
+rohit sharma,6,1,16.3,rohit sharma,100.0,rohit sharma,2024.0,1,0,43,43,43,29,148.28,0,0,7,1,1,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,16.3,16.410166666666736
+tilak varma,6,0,8.0,n. tilak varma,88.0,n. tilak varma,2024.0,1,0,25,25,25,19,131.58,0,0,1,1,2,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,8.0,7.954166666666667
+heinrich klaasen,10,1,23.0,heinrich klaasen,100.0,heinrich klaasen,2024.0,1,0,63,63,63,29,217.24,0,1,0,8,0,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,23.0,23.1675
+pat cummins,10,0,18.0,pat cummins,100.0,pat cummins,2024.0,1,1,0,0*,0,1,0,0,0,0,0,1,0,1,24,32,1,1/32,32,8,24,0,0,0.734648370497427,18.0,17.989166666666666
+abhishek sharma,10,0,14.0,abhishek sharma,100.0,abhishek sharma,2024.0,1,0,32,32,32,19,168.42,0,0,4,2,0,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,14.0,13.260333333333334
+travis head,10,1,14.0,travis head,100.0,travis head,2017.0,7,2,151,75*,30.2,108,139.81,0,1,9,6,2,0,7,48,81,2,2/30,40.50,10.12,24.00,0,0,0.734648370497427,14.0,13.637166666666667
+nitish kumar reddy,10,0,6.0,nitish kumar reddy,100.0,nitish kumar reddy,2023.0,2,0,0,0,0,0,0,0,0,0,0,1,0,2,30,54,0,0/19,0,10.8,0,0,0,0.734648370497427,6.0,6.0841666666666665
+ruturaj gaikwad,1,1,18.0,ruturaj gaikwad,100.0,ruturaj gaikwad,2024.0,2,0,61,46,30.5,51,119.61,0,0,8,1,0,0,2,0,0,0,0,0,0,0,0,0,0.734648370497427,18.0,17.8275
+ravindra jadeja,1,0,18.0,ravindra jadeja,100.0,ravindra jadeja,2024.0,2,1,25,25*,0,17,147.06,0,0,0,1,0,0,2,24,21,0,0/21,0,5.25,0,0,0,0.734648370497427,18.0,17.913
+matheesha pathirana,1,2,13.0,matheesha pathirana,100.0,matheesha pathirana,2023.0,12,0,0,0,0,0,0,0,0,0,0,4,0,12,278,371,19,3/15,19.53,8.01,14.63,0,0,0.734648370497427,13.0,12.944166666666666
+shivam dube,1,0,12.0,shivam dube,100.0,shivam dube,2024.0,2,2,70,36*,0,42,166.67,0,0,5,5,0,0,2,0,0,0,0,0,0,0,0,0,0.734648370497427,12.0,12.0175
+ms dhoni,1,1,4.0,ms dhoni,100.0,ms dhoni,2024.0,2,0,0,0,0,0,0,0,0,0,0,2,0,2,0,0,0,0,0,0,0,0,0,0.734648370497427,4.0,3.9946666666666664
+axar patel,2,0,16.5,axar patel,100.0,axar patel,2024.0,1,0,21,21,21,13,161.54,0,0,2,1,0,0,1,24,25,0,0/25,0,6.25,0,0,0,0.734648370497427,16.5,16.464000000000002
+kuldeep yadav,2,2,13.25,kuldeep yadav,100.0,kuldeep yadav,2024.0,1,0,1,1,1,2,50,0,0,0,0,0,0,1,24,20,2,2/20,10,5,12,0,0,0.734648370497427,13.25,13.014166666666666
+tristan stubbs,2,1,10.0,tristan stubbs,100.0,tristan stubbs,2024.0,1,0,5,5,5,8,62.5,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,10.0,9.993333333333334
+abishek porel,2,1,4.0,abishek porel,100.0,abishek porel,2024.0,1,1,32,32*,0,10,320,0,0,4,2,0,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,4.0,3.9933333333333327
+rinku singh,4,1,13.0,rinku singh,100.0,rinku singh,2024.0,1,0,23,23,23,15,153.33,0,0,3,0,2,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,13.0,13.045833333333333
+varun chakravarthy,4,0,12.0,varun chakaravarthy,97.2972972972973,varun chakaravarthy,2024.0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,24,55,1,1/55,55,13.75,24,0,0,0.734648370497427,12.0,11.994166666666667
+sunil narine,4,2,12.0,sunil narine,100.0,sunil narine,2024.0,1,0,2,2,2,4,50,0,0,0,0,0,0,1,24,19,1,1/19,19,4.75,24,0,0,0.734648370497427,12.0,12.084166666666667
+andre russell,4,0,12.0,andre russell,100.0,andre russell,2024.0,1,1,64,64*,0,25,256,0,1,3,7,0,0,1,12,25,2,2/25,12.50,12.5,6.00,0,0,0.734648370497427,12.0,12.0425
+harshit rana,4,2,4.0,harshit rana,100.0,harshit rana,2024.0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,24,33,3,3/33,11,8.25,8,0,0,0.734648370497427,4.0,3.9966666666666657
+ramandeep singh,4,0,4.0,ramandeep singh,100.0,ramandeep singh,2024.0,1,0,35,35,35,17,205.88,0,0,1,4,0,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,4.0,4.001333333333333
+sanju samson,9,1,18.0,sanju samson,100.0,sanju samson,2024.0,1,1,82,82*,0,52,157.69,0,1,3,6,0,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,18.0,17.9985
+yashasvi jaiswal,9,0,18.0,yashasvi jaiswal,100.0,yashasvi jaiswal,2024.0,1,0,24,24,24,12,200,0,0,3,1,0,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,18.0,17.791500000000006
+riyan parag,9,0,14.0,riyan parag,100.0,riyan parag,2024.0,1,0,43,43,43,29,148.28,0,0,1,3,0,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,14.0,13.249666666666666
+dhruv jurel,9,1,14.0,dhruv jurel,100.0,dhruv jurel,2024.0,1,1,20,20*,0,12,166.67,0,0,1,1,3,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,14.0,13.116999999999999
+shimron hetmyer,9,1,11.0,shimron hetmyer,100.0,shimron hetmyer,2024.0,1,0,5,5,5,7,71.43,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,11.0,11.005
+sandeep sharma,9,2,4.0,sandeep sharma,100.0,sandeep sharma,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,18,22,1,1/22,22,7.33,18,0,0,0.734648370497427,4.0,4.005333333333334
+rashid khan,3,2,18.0,rashid khan,100.0,rashid khan,2024.0,1,1,4,4*,0,3,133.33,0,0,0,0,1,0,2,42,57,1,1/34,57,8.14,42,0,0,0.734648370497427,18.0,17.935666666666666
+shubman gill,3,1,16.5,shubman gill,100.0,shubman gill,2024.0,1,0,31,31,31,22,140.91,0,0,3,1,0,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,16.5,16.52983333333334
+sai sudharsan,3,0,8.5,b. sai sudharsan,89.65517241379311,b. sai sudharsan,2024.0,1,0,45,45,45,39,115.38,0,0,3,1,0,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,8.5,8.491666666666667
+rahul tewatia,3,0,4.0,rahul tewatia,100.0,rahul tewatia,2024.0,1,0,22,22,22,15,146.67,0,0,2,1,1,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,4.0,3.999999999999999
+m shahrukh khan,3,0,4.0,shahrukh khan,92.85714285714286,shahrukh khan,2023.0,14,6,156,41*,22.29,94,165.96,0,0,13,9,7,0,14,0,0,0,0,0,0,0,0,0,0.734648370497427,4.0,3.984666666666666
+nicholas pooran,5,1,21.0,nicholas pooran,100.0,nicholas pooran,2024.0,1,1,64,64*,0,41,156.1,0,1,4,4,0,0,1,0,0,0,0,0,0,0,0,0,0.734648370497427,21.0,22.324
+ravi bishnoi,5,2,11.0,ravi bishnoi,100.0,ravi bishnoi,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,24,38,1,1/38,38,9.5,24,0,0,0.734648370497427,11.0,10.998333333333333
+mayank yadav,5,2,11.0,mayank yadav,100.0,mayank yadav,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.734648370497427,11.0,11.031666666666666
+mohsin khan,5,2,4.0,mohsin khan,100.0,mohsin khan,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,24,45,1,1/45,45,11.25,24,0,0,0.734648370497427,4.0,3.9926666666666675
+ayush badoni,5,0,4.0,ayush badoni,100.0,ayush badoni,2024.0,1,0,1,1,1,5,20,0,0,0,0,0,0,1,6,6,0,0/6,0,6.00,0,0,0,0.734648370497427,4.0,4.0
+shashank singh,7,0,5.5,shashank singh,100.0,shashank singh,2024.0,2,1,21,21*,21,9,233.33,0,0,1,2,1,0,2,0,0,0,0,0,0,0,0,0,0.734648370497427,5.5,5.4160438596491245
+prabhsimran singh,7,1,4.0,prabhsimran singh,100.0,prabhsimran singh,2024.0,2,0,51,26,25.5,34,150,0,0,7,2,0,0,2,0,0,0,0,0,0,0,0,0,0.734648370497427,4.0,4.006666666666668
+jos buttler,3,1,15.75,jos buttler,100.0,jos buttler,2024.0,1,0,11,11,11,9,122.22,0,0,2,0,1,0,1,0,0,0,0,0,0,0,0,0,2.0,15.75,16.146000000000008
+shreyas iyer,7,1,26.75,shreyas iyer,100.0,shreyas iyer,2024.0,1,0,0,0,0,2,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,2.0,26.75,25.62516666666667
+rishabh pant,5,1,27.0,rishabh pant,100.0,rishabh pant,2024.0,1,0,18,18,18,13,138.46,0,0,2,0,1,1,1,0,0,0,0,0,0,0,0,0,2.0,27.0,25.496833333333335
+kagiso rabada,3,2,10.75,kagiso rabada,100.0,kagiso rabada,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,48,59,3,2/23,19.67,7.38,16,0,0,2.0,10.75,10.876666666666667
+arshdeep singh,7,2,18.0,arshdeep singh,100.0,arshdeep singh,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,44,68,2,2/28,34,9.27,22,0,0,2.0,18.0,18.031666666666666
+mitchell starc,2,2,11.75,mitchell starc,100.0,mitchell starc,2024.0,1,1,6,6*,0,3,200,0,0,1,0,0,0,1,24,53,0,0/53,0,13.25,0,0,0,2.0,11.75,11.91
+yuzvendra chahal,7,2,18.0,yuzvendra chahal,100.0,yuzvendra chahal,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,18,25,1,1/25,25.00,8.33,18.00,0,0,2.0,18.0,18.04083333333333
+liam livingstone,8,0,8.75,liam livingstone,100.0,liam livingstone,2024.0,2,1,55,38*,55,34,161.76,0,0,3,4,0,0,2,0,0,0,0,0,0,0,0,0,2.0,8.75,8.695833333333333
+david miller,5,1,7.5,david miller,100.0,david miller,2024.0,1,0,12,12,12,11,109.09,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,1.5,7.5,7.525833333333333
+kl rahul,2,1,14.0,kl rahul,100.0,kl rahul,2024.0,1,0,58,58,58,44,131.82,0,1,4,2,2,0,1,0,0,0,0,0,0,0,0,0,2.0,14.0,13.336166666666667
+mohammed shami,10,2,10.0,mohammad shami,92.85714285714286,mohammad shami,2021.0,14,3,13,9*,13,17,76.47,0,0,0,0,1,0,14,316,395,19,3/21,20.78,7.5,16.63,0,0,2.0,10.0,9.900833333333333
+mohammed siraj,3,2,12.25,mohammed siraj,100.0,mohammed siraj,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,48,64,2,2/26,32,8,24,0,0,2.0,12.25,12.150833333333333
+harry brook,2,1,6.25,harry brook,100.0,harry brook,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,2.0,6.25,6.179959064327486
+devon conway,1,1,6.25,devon conway,100.0,devon conway,2023.0,16,2,672,92*,51.69,481,139.71,0,6,77,18,6,0,16,0,0,0,0,0,0,0,0,0,2.0,6.25,6.2255994152046785
+jake fraser-mcgurk,2,1,9.0,jake fraser-mcgurk,100.0,jake fraser-mcgurk,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,2.0,9.0,8.895
+aiden markram,5,1,2.0,aiden markram,100.0,aiden markram,2024.0,1,0,18,18,18,13,138.46,0,0,2,0,1,0,1,0,0,0,0,0,0,0,0,0,2.0,2.0,1.9936666666666663
+devdutt padikkal,8,1,2.0,devdutt padikkal,100.0,devdutt padikkal,2024.0,1,0,0,0,0,3,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,2.0,1.9933333333333334
+rahul tripathi,1,1,3.4,rahul tripathi,100.0,rahul tripathi,2024.0,1,0,20,20,20,20,100,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0.75,3.4,3.485333333333333
+david warner,0,1,5.185964912280701,david warner,100.0,david warner,2024.0,1,0,29,29,29,21,138.1,0,0,3,2,1,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+ravichandran ashwin,1,0,9.75,ravichandran ashwin,100.0,ravichandran ashwin,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,24,35,1,1/35,35,8.75,24,0,0,2.0,9.75,9.826666666666666
+venkatesh iyer,4,0,23.75,venkatesh iyer,100.0,venkatesh iyer,2024.0,1,0,7,7,7,5,140,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,2.0,23.75,23.92
+mitchell marsh,5,0,3.4,mitchell marsh,100.0,mitchell marsh,2024.0,1,0,20,20,20,12,166.67,0,0,2,2,0,0,1,24,52,0,0/52,0,13,0,0,0,2.0,3.4,3.4299999999999917
+glenn maxwell,7,0,4.2,glenn maxwell,100.0,glenn maxwell,2024.0,2,0,3,3,1.5,6,50,0,0,0,0,1,0,2,24,36,2,2/29,18.00,9,12.00,0,0,2.0,4.2,4.205333333333352
+harshal patel,10,0,8.0,harshal patel,100.0,harshal patel,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,48,92,3,2/47,30.67,11.5,16,0,0,2.0,8.0,8.100833333333334
+rachin ravindra,1,0,4.0,rachin ravindra,100.0,rachin ravindra,2024.0,2,0,83,46,41.5,35,237.14,0,0,9,6,2,0,2,0,0,0,0,0,0,0,0,0,1.5,4.0,4.002000000000002
+marcus stoinis,7,0,11.0,marcus stoinis,100.0,marcus stoinis,2024.0,1,0,3,3,3,4,75,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,11.0,11.025
+jonny bairstow,0,1,5.185964912280701,jonny bairstow,100.0,jonny bairstow,2024.0,2,0,17,9,8.5,9,188.89,0,0,4,0,1,0,2,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.19401461988306
+quinton de kock,4,1,3.6,quinton de kock,100.0,quinton de kock,2024.0,1,0,4,4,4,5,80,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,3.6,3.548000000000005
+rahmanullah gurbaz,4,1,2.0,rahmanullah gurbaz,100.0,rahmanullah gurbaz,2023.0,11,0,227,81,20.64,170,133.53,0,2,17,15,10,0,11,0,0,0,0,0,0,0,0,0,2.0,2.0,1.9903333333333337
+ishan kishan,10,1,11.25,ishan kishan,100.0,ishan kishan,2024.0,1,0,0,0,0,4,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,11.25,11.160833333333333
+phil salt,8,1,11.5,phil salt,100.0,phil salt,2024.0,1,0,54,54,54,40,135,0,1,3,3,0,0,1,0,0,0,0,0,0,0,0,0,2.0,11.5,11.2525
+jitesh sharma,8,1,11.0,jitesh sharma,100.0,jitesh sharma,2024.0,2,0,36,27,18,29,124.14,0,0,2,2,4,0,2,0,0,0,0,0,0,0,0,0,1.0,11.0,11.0275
+khaleel ahmed,1,2,4.8,khaleel ahmed,100.0,khaleel ahmed,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,24,43,2,2/43,21.50,10.75,12.00,0,0,2.0,4.8,4.926081871345019
+trent boult,6,2,12.5,trent boult,100.0,trent boult,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,24,35,2,2/35,17.5,8.75,12,0,0,2.0,12.5,12.430333333333333
+josh hazlewood,8,2,12.5,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,12.5,12.441166666666666
+avesh khan,5,2,9.75,avesh khan,100.0,avesh khan,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,18,21,0,0/21,0,7,0,0,0,2.0,9.75,9.866666666666667
+prasidh krishna,3,2,9.5,prasidh krishna,100.0,prasidh krishna,2022.0,17,2,6,4*,6,12,50,0,0,0,0,2,0,17,399,551,19,3/22,29,8.29,21,0,0,2.0,9.5,9.475833333333334
+t natarajan,2,2,10.75,t natarajan,100.0,t natarajan,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,24,32,3,3/32,10.67,8,8,0,0,2.0,10.75,10.868333333333334
+anrich nortje,4,2,6.5,anrich nortje,100.0,anrich nortje,2023.0,10,4,37,23*,12.33,29,127.59,0,0,6,0,2,0,10,240,364,10,2/20,36.4,9.1,24,0,0,2.0,6.5,6.430812865497076
+noor ahmad,1,2,10.0,noor ahmad,100.0,noor ahmad,2023.0,13,1,8,7*,4,9,88.89,0,0,1,0,2,0,13,283,369,16,3/37,23.06,7.82,17.69,0,0,2.0,10.0,9.89
+rahul chahar,10,2,3.2,rahul chahar,100.0,rahul chahar,2024.0,2,0,0,0,0,0,0,0,0,0,0,1,0,2,30,49,1,1/33,49,9.8,30,0,0,1.0,3.2,3.368666666666668
+wanindu hasaranga,9,2,5.25,wanindu hasaranga,100.0,wanindu hasaranga,2023.0,8,3,33,12*,16.5,28,117.86,0,0,3,0,0,0,8,174,258,9,2/24,28.67,8.9,19.33,0,0,2.0,5.25,5.280535087719301
+waqar salamkheil,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+maheesh theekshana,9,2,4.4,maheesh theekshana,100.0,maheesh theekshana,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,24,36,0,0/36,0,9,0,0,0,2.0,4.4,4.30400000000001
+adam zampa,10,2,2.4,adam zampa,100.0,adam zampa,2020.0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,66,92,2,1/12,46,8.36,33,0,0,2.0,2.4,2.485999999999999
+yash dhull,0,1,5.185964912280701,yash dhull,100.0,yash dhull,2023.0,4,0,16,13,5.33,23,69.57,0,0,1,0,2,0,4,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+abhinav manohar,10,1,3.2,abhinav manohar,100.0,abhinav manohar,2023.0,9,0,114,42,19,83,137.35,0,0,6,7,4,0,9,0,0,0,0,0,0,0,0,0,0.3,3.2,3.2560000000000136
+karun nair,2,1,0.5,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.5,0.49883333333333374
+angkrish raghuvanshi,4,1,3.0,angkrish raghuvanshi,100.0,angkrish raghuvanshi,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,3.0,2.976666666666669
+anmolpreet singh,0,1,5.185964912280701,anmolpreet singh,100.0,anmolpreet singh,2023.0,4,0,105,36,26.25,82,128.05,0,0,15,2,1,0,4,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+atharva taide,10,1,0.3,atharva taide,100.0,atharva taide,2023.0,7,0,186,66,26.57,129,144.19,0,2,20,6,5,0,7,0,0,0,0,0,0,0,0,0,0.3,0.3,0.30099999999999844
+nehal wadhera,7,1,4.2,nehal wadhera,100.0,nehal wadhera,2023.0,14,1,241,64,26.78,166,145.18,0,2,23,12,4,0,14,0,0,0,0,0,0,0,0,0,0.3,4.2,4.168666666666687
+harpreet brar,7,0,1.5,harpreet brar,100.0,harpreet brar,2024.0,2,2,4,2*,0,4,100,0,0,0,0,2,0,2,42,27,3,2/13,9.00,3.86,14.00,0,0,0.3,1.5,1.5228333333333348
+naman dhir,6,0,5.25,naman dhir,100.0,naman dhir,2024.0,1,0,20,20,20,10,200,0,0,3,1,1,0,1,6,13,0,0/13,0,13,0,0,0,0.3,5.25,5.247271929824566
+mahipal lomror,3,0,1.7,mahipal lomror,100.0,mahipal lomror,2024.0,1,1,17,17*,0,8,212.5,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0,0,0.5,1.7,1.724666666666665
+sameer rizvi,2,0,0.95,sameer rizvi,100.0,sameer rizvi,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0.3,0.95,0.9936666666666661
+abdul samad,5,0,4.2,abdul samad,100.0,abdul samad,2024.0,1,0,15,15,15,11,136.36,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0.3,4.2,4.181333333333352
+vijay shankar,1,0,1.2,vijay shankar,100.0,vijay shankar,2024.0,1,1,6,6*,0,5,120,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,1.2,1.2139999999999964
+ashutosh sharma,2,0,3.8,ashutosh sharma,100.0,ashutosh sharma,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,3.8,3.775999999999987
+nishant sindhu,3,0,0.3,nishant sindhu,100.0,nishant sindhu,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.3,0.2999999999999983
+utkarsh singh,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+aryan juyal,5,1,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+kumar kushagra,3,1,0.65,kumar kushagra,100.0,kumar kushagra,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.65,0.6353333333333357
+robin minz,6,1,0.65,robin minz,100.0,robin minz,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.65,0.636666666666669
+anuj rawat,3,1,0.3,anuj rawat,100.0,anuj rawat,2024.0,2,0,59,48,29.5,39,151.28,0,0,5,3,4,0,2,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+luvnith sisodia,4,1,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+vishnu vinod,7,1,0.95,vishnu vinod,100.0,vishnu vinod,2023.0,3,0,37,30,12.33,31,119.35,0,0,2,2,1,0,3,0,0,0,0,0,0,0,0,0,0.3,0.95,0.9714999999999967
+upendra yadav,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+vaibhav arora,4,2,1.8,vaibhav arora,100.0,vaibhav arora,2023.0,5,2,3,2*,0,2,150,0,0,0,0,3,0,5,96,146,5,2/30,29.2,9.13,19.2,0,0,0.3,1.8,1.7843333333333369
+rasikh salam,8,2,6.0,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,6.0,6.060833333333333
+akash madhwal,9,2,1.2,akash madhwal,100.0,akash madhwal,2023.0,8,0,0,0,0,0,0,0,0,0,0,0,0,8,153,219,14,5/5,15.64,8.59,10.93,1,1,0.3,1.2,1.2019999999999944
+mohit sharma,2,2,2.2,mohit sharma,100.0,mohit sharma,2024.0,1,0,0,0,0,0,0,0,0,0,0,1,0,2,30,39,2,2/32,19.5,7.8,15,0,0,0.5,2.2,2.1643333333333366
+simarjeet singh,10,2,1.5,simarjeet singh,100.0,simarjeet singh,2022.0,6,2,7,3*,7,8,87.5,0,0,0,0,1,0,6,108,138,4,2/27,34.5,7.67,27,0,0,0.3,1.5,1.548000000000002
+yash thakur,7,2,1.6,yash thakur,100.0,yash thakur,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,18,43,0,0/43,0,14.33,0,0,0,0.4,1.6,1.5911666666666724
+kartik tyagi,0,2,5.185964912280701,kartik tyagi,100.0,kartik tyagi,2023.0,3,0,0,0,0,0,0,0,0,0,0,0,0,3,37,92,1,1/30,92,14.92,37,0,0,0.3,5.185964912280701,5.187459064327506
+vijaykumar vyshak,7,2,1.8,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,1.8,1.7740000000000051
+piyush chawla,0,2,5.185964912280701,piyush chawla,100.0,piyush chawla,2024.0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,18,31,1,1/31,31,10.33,18,0,0,0.5,5.185964912280701,5.185964912280722
+shreyas gopal,1,2,0.3,shreyas gopal,100.0,shreyas gopal,2022.0,1,1,9,9*,0,7,128.57,0,0,2,0,0,0,1,18,34,1,1/34,34.00,11.33,18.00,0,0,0.3,0.3,0.30066666666666503
+mayank markande,4,2,0.3,mayank markande,100.0,mayank markande,2024.0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,24,39,2,2/39,19.50,9.75,12.00,0,0,0.3,0.3,0.2999999999999983
+suyash sharma,8,2,2.6,suyash sharma,100.0,suyash sharma,2024.0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,12,18,0,0/18,0,9,0,0,0,0.3,2.6,2.5933333333333426
+karn sharma,6,2,0.5,karn sharma,100.0,karn sharma,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,12,24,1,1/24,24.00,12,12.00,0,0,0.5,0.5,0.4980000000000001
+kumar kartikeya,9,2,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+manav suthar,3,2,0.3,manav suthar,100.0,manav suthar,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.3,0.2999999999999983
+mayank agarawal,0,1,5.185964912280701,mayank agarwal,96.55172413793105,mayank agarwal,2024.0,1,0,32,32,32,21,152.38,0,0,4,1,0,0,1,0,0,0,0,0,0,0,0,0,1.0,5.185964912280701,5.185964912280722
+faf du plessis,2,1,2.0,faf du plessis,100.0,faf du plessis,2024.0,2,0,38,35,19,30,126.67,0,0,8,0,0,0,2,0,0,0,0,0,0,0,0,0,2.0,2.0,1.9946666666666666
+glenn phillips,3,1,2.0,glenn phillips,100.0,glenn phillips,2023.0,5,0,39,25,7.8,22,177.27,0,0,2,4,2,0,5,18,20,1,1/10,20,6.67,18,0,0,2.0,2.0,1.9826666666666668
+rovman powell,4,1,1.5,rovman powell,100.0,rovman powell,2023.0,3,0,7,4,2.33,9,77.78,0,0,1,0,0,0,3,12,18,1,1/18,18.00,9,12.00,0,0,1.5,1.5,1.5130000000000006
+ajinkya rahane,4,1,1.5,ajinkya rahane,100.0,ajinkya rahane,2024.0,2,0,39,27,19.5,31,125.81,0,0,0,2,0,0,2,0,0,0,0,0,0,0,0,0,1.5,1.5,1.507666666666667
+prithvi shaw,0,1,5.185964912280701,prithvi shaw,100.0,prithvi shaw,2023.0,8,0,106,54,13.25,85,124.71,0,1,16,1,1,0,8,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+kane williamson,0,1,5.185964912280701,kane williamson,100.0,kane williamson,2023.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+sam curran,1,0,2.4,sam curran,100.0,sam curran,2024.0,2,0,86,63,43,64,134.38,0,1,9,1,1,0,2,24,40,1,1/30,40,10,24,0,0,2.0,2.4,2.425333333333322
+marco jansen,7,0,7.0,marco jansen,100.0,marco jansen,2024.0,1,1,1,1*,0,1,100,0,0,0,0,2,0,1,18,40,0,0/40,0,13.33,0,0,0,1.25,7.0,6.829166666666667
+daryl mitchell,0,0,5.185964912280701,daryl mitchell,100.0,daryl mitchell,2024.0,2,1,30,22,30,26,115.38,0,0,1,2,0,0,2,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+daryl mitchell,0,0,5.185964912280701,daryl mitchell,100.0,daryl mitchell,2024.0,2,1,30,22,30,26,115.38,0,0,1,2,0,0,2,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+krunal pandya,8,0,5.75,krunal pandya,100.0,krunal pandya,2024.0,1,1,3,3*,0,5,60,0,0,0,0,1,0,1,24,19,0,0/19,0,4.75,0,0,0,2.0,5.75,5.584836257309944
+nitish rana,9,0,4.2,nitish rana,100.0,nitish rana,2024.0,1,0,9,9,9,11,81.82,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,4.2,4.193333333333354
+washington sundar,3,0,3.2,washington sundar,100.0,washington sundar,2023.0,7,1,60,24*,15,60,100,0,0,6,0,2,0,7,106,146,3,3/28,48.67,8.26,35.33,0,0,2.0,3.2,3.2093333333333462
+shardul thakur,0,0,5.185964912280701,shardul thakur,100.0,shardul thakur,2023.0,11,2,113,68,14.13,70,161.43,0,1,13,4,4,0,11,126,220,7,2/23,31.43,10.48,18,0,0,2.0,5.185964912280701,5.18617836257312
+srikar bharat,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+alex carey,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.0,5.185964912280701,5.185964912280722
+donovan ferreira,2,1,0.75,donovan ferreira,100.0,donovan ferreira,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.75,0.75,0.7485000000000003
+shai hope,0,1,5.185964912280701,shai hope,100.0,shai hope,2024.0,1,0,33,33,33,25,132,0,0,2,2,0,0,1,0,0,0,0,0,0,0,0,0,1.25,5.185964912280701,5.185964912280722
+josh inglis,7,1,2.6,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,2.6,2.602000000000011
+ryan rickelton,6,1,1.0,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.0,1.0,1.0005000000000004
+deepak chahar,6,2,9.25,deepak chahar,100.0,deepak chahar,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,24,37,1,1/37,37.00,9.25,24.00,0,0,2.0,9.25,9.101666666666667
+gerald coetzee,3,2,2.4,gerald coetzee,100.0,gerald coetzee,2024.0,1,0,1,1,1,3,33.33,0,0,0,0,0,0,1,24,27,2,2/27,13.5,6.75,12,0,0,1.25,2.4,2.437999999999993
+akash deep,5,2,8.0,akash deep,100.0,akash deep,2023.0,2,0,17,17,17,8,212.5,0,0,2,1,1,0,2,30,59,1,1/29,59,11.8,30,0,0,1.0,8.0,7.984166666666667
+tushar deshpande,9,2,6.5,tushar deshpande,100.0,tushar deshpande,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,24,47,0,0/47,0,11.75,0,0,0,1.0,6.5,6.385833333333333
+lockie ferguson,7,2,2.0,lockie ferguson,100.0,lockie ferguson,2023.0,3,0,0,0,0,0,0,0,0,0,0,0,0,3,46,96,1,1/19,96,12.52,46,0,0,2.0,2.0,1.9929999999999999
+bhuvneshwar kumar,8,2,10.75,bhuvneshwar kumar,100.0,bhuvneshwar kumar,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,24,51,0,0/51,0,12.75,0,0,0,2.0,10.75,11.021666666666667
+mukesh kumar,2,2,8.0,mukesh kumar,100.0,mukesh kumar,2023.0,10,3,7,6*,0,9,77.78,0,0,0,0,3,0,10,186,326,7,2/30,46.57,10.52,26.57,0,0,2.0,8.0,8.058333333333334
+am ghazanfar,6,2,4.8,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,4.8,4.933692982456127
+akeal hosein,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,5.185964912280701,5.185964912280722
+keshav maharaj,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+mujeeb ur rahman,0,2,5.185964912280701,mujeeb ur rahman,100.0,mujeeb ur rahman,2021.0,1,1,1,1*,0,1,100,0,0,0,0,0,0,1,24,29,2,2/29,14.50,7.25,12.00,0,0,2.0,5.185964912280701,5.185964912280722
+adil rashid,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+vijayakanth viyaskanth,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+ricky bhui,0,1,5.185964912280701,ricky bhui,100.0,ricky bhui,2024.0,1,0,3,3,3,7,42.86,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+swastik chikara,8,1,0.3,swastik chhikara,96.7741935483871,swastik chhikara,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.3,0.2999999999999983
+aarya desai,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+shubham dubey,9,1,0.8,shubham dubey,100.0,shubham dubey,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.8,0.7931666666666701
+madhav kaushik,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+pukhraj mann,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+shaik rasheed,1,1,0.3,shaik rasheed,100.0,shaik rasheed,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.3,0.2999999999999983
+himmat singh,5,1,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+mayank dagar,0,0,5.185964912280701,mayank dagar,100.0,mayank dagar,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,30,40,0,0/6,0,8,0,0,0,0.3,5.185964912280701,5.185964912280722
+anshul kamboj,1,0,3.4,anshul kamboj,100.0,anshul kamboj,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,3.4,3.4446666666666617
+arshad khan,3,0,1.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,1.3,1.2868333333333393
+darshan nalkande,2,0,0.3,darshan nalkande,100.0,darshan nalkande,2023.0,1,0,0,0,0.00,1,0.00,0,0,0,0,0,0,1,24,44,1,1/44,44,11,24,0,0,0.3,0.3,0.30066666666666503
+suyash prabhudessai,0,0,5.185964912280701,suyash s prabhudessai,95.0,suyash s prabhudessai,2023.0,5,0,35,19,8.75,29,120.69,0,0,1,2,5,0,5,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+anukul roy,4,0,0.4,anukul roy,100.0,anukul roy,2023.0,4,2,23,13*,11.5,19,121.05,0,0,3,0,4,0,4,48,65,3,2/19,21.67,8.13,16,0,0,0.3,0.4,0.3893333333333345
+swapnil singh,8,0,0.5,swapnil singh,100.0,swapnil singh,2023.0,2,1,2,2*,0,4,50,0,0,0,0,0,0,2,12,18,0,0/7,0,9,0,0,0,0.3,0.5,0.4955000000000002
+sanvir singh,0,0,5.185964912280701,sanvir singh,100.0,sanvir singh,2023.0,2,1,11,7,11,9,122.22,0,0,1,1,0,0,2,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+aravelly avanish,0,1,5.185964912280701,avanish rao aravelly,88.88888888888889,avanish rao aravelly,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,5.185964912280701,5.185964912280722
+vansh bedi,1,1,0.55,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.55,0.5311666666666675
+saurav chauhan,0,1,5.185964912280701,saurav chuahan,92.85714285714286,saurav chuahan,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,5.185964912280701,5.185964912280722
+harvik desai,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+tom kohler-cadmore,0,1,5.185964912280701,tom kohler-cadmore,100.0,tom kohler-cadmore,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.5,5.185964912280701,5.185964912280722
+kunal singh rathore,9,1,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+br sharath,0,1,5.185964912280701,br sharath,100.0,br sharath,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,5.185964912280701,5.185964912280722
+gurnoor brar,3,2,1.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,1.3,1.2895000000000059
+mukesh choudhary,1,2,0.3,mukesh choudhary,100.0,mukesh choudhary,2022.0,13,1,6,4,6,6,100,0,0,1,0,3,0,13,273,424,16,4/46,26.5,9.32,17.06,1,0,0.3,0.3,0.2999999999999983
+sakib hussain,0,2,5.185964912280701,sakib hussain,100.0,sakib hussain,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,5.185964912280701,5.185964912280722
+vidwath kaverappa,0,2,5.185964912280701,vidwath kaverappa,100.0,vidwath kaverappa,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,5.185964912280701,5.185964912280722
+rajan kumar,0,2,5.185964912280701,rajan kumar,100.0,rajan kumar,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,5.185964912280701,5.185964912280722
+sushant mishra,0,2,5.185964912280701,sushant mishra,100.0,sushant mishra,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,5.185964912280701,5.185964912280722
+arjun tendulkar,6,2,0.3,arjun tendulkar,100.0,arjun tendulkar,2023.0,4,0,13,13,13,9,144.44,0,0,0,1,0,0,4,59,92,3,1/9,30.67,9.36,19.67,0,0,0.3,0.3,0.2999999999999983
+zeeshan ansari,10,2,0.4,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.4,0.38383333333333464
+prince choudhary,0,2,5.185964912280701,prince choudhary,100.0,prince choudhary,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,5.185964912280701,5.185964912280722
+himanshu sharma,0,2,5.185964912280701,himanshu sharma,100.0,himanshu sharma,2023.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,18,28,0,0/28,0,9.33,0,0,0,0.3,5.185964912280701,5.185964912280722
+manimaran siddharth,5,2,0.75,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.75,0.7498333333333336
+digvesh singh,5,2,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+prashant solanki,0,2,5.185964912280701,prashant solanki,100.0,prashant solanki,2022.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,36,38,2,2/20,19,6.33,18,0,0,0.3,5.185964912280701,5.185964912280722
+jhathavedh subramanyan,0,2,5.185964912280701,jhathavedh subramanyan,100.0,jhathavedh subramanyan,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,5.185964912280701,5.185964912280722
+finn allen,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+dewald brevis,0,1,5.185964912280701,dewald brevis,100.0,dewald brevis,2024.0,1,0,46,46,46,38,121.05,0,0,2,3,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.189511695906454
+ben duckett,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+manish pandey,4,1,0.75,manish pandey,100.0,manish pandey,2023.0,10,0,160,50,17.78,146,109.59,0,1,15,3,3,0,10,0,0,0,0,0,0,0,0,0,0.75,0.75,0.7518333333333332
+rilee rossouw,0,1,5.185964912280701,rilee rossouw,100.0,rilee rossouw,2023.0,9,2,209,82*,29.86,141,148.23,0,1,17,11,3,0,9,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+sherfane rutherford,3,1,2.6,sherfane rutherford,100.0,sherfane rutherford,2022.0,3,0,33,28,16.5,50,66,0,0,1,1,0,0,3,0,0,0,0,0,0,0,0,0,1.5,2.6,2.5733333333333417
+ashton turner,0,1,5.185964912280701,ashton turner,100.0,ashton turner,2019.0,0,0,0,0,0,0,0,0,0,0,0,0,0,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,1.0,5.185964912280701,5.185964912280722
+james vince,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+shahbaz ahmed,5,0,2.4,shahbaz ahamad,88.88888888888889,shahbaz ahamad,2024.0,1,0,16,16,16,5,320,0,0,1,2,0,0,1,6,14,0,0/14,0,14,0,0,0,1.0,2.4,2.447333333333326
+moeen ali,4,0,2.0,moeen ali,100.0,moeen ali,2023.0,15,3,124,23,17.71,91,136.26,0,0,12,6,4,0,15,156,195,9,4/26,21.67,7.5,17.33,1,0,2.0,2.0,1.9896666666666667
+tim david,8,0,3.0,tim david,100.0,tim david,2024.0,1,0,11,11,11,10,110,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,3.0,2.8693333333333353
+deepak hooda,1,0,1.7,deepak hooda,100.0,deepak hooda,2024.0,1,0,26,26,26,13,200,0,0,2,2,1,0,1,0,0,0,0,0,0,0,0,0,0.75,1.7,1.7203333333333324
+will jacks,6,0,5.25,will jacks,100.0,will jacks,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,2.0,5.25,5.229160818713458
+azmatullah omarzai,7,0,2.4,azmatullah omarzai,100.0,azmatullah omarzai,2024.0,1,0,17,17,17,11,154.55,0,0,1,1,0,0,2,36,57,2,2/27,28.5,9.5,18,0,0,1.5,2.4,2.4426666666666583
+sai kishore,3,0,2.0,sai kishore,100.0,sai kishore,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,42,52,2,1/24,26,7.43,21,0,0,0.75,2.0,1.9933333333333334
+romario shepherd,8,0,1.5,romario shepherd,100.0,romario shepherd,2023.0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,1.5,1.514333333333334
+tom banton,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+sam billings,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,5.185964912280701,5.185964912280722
+jordan cox,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.25,5.185964912280701,5.185964912280722
+ben mcdermott,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+kusal mendis,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+kusal perera,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+josh philippe,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+tim seifert,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.25,5.185964912280701,5.185964912280722
+nandre burger,0,2,5.185964912280701,nandre burger,100.0,nandre burger,2024.0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,18,30,1,1/30,30,10,18,0,0,1.25,5.185964912280701,5.185964912280722
+spencer johnson,4,2,2.8,spencer johnson,100.0,spencer johnson,2024.0,1,0,0,0,0,0,0,0,0,0,0,1,0,2,30,52,3,2/25,17.33,10.4,10,0,0,2.0,2.8,2.680666666666661
+umran malik,4,2,0.75,umran malik,100.0,umran malik,2023.0,8,1,19,19*,19,8,237.5,0,0,1,2,1,0,8,120,217,5,2/32,43.4,10.85,24,0,0,0.75,0.75,0.7536666666666666
+mustafizur rahman,0,2,5.185964912280701,mustafizur rahman,100.0,mustafizur rahman,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,24,29,4,4/29,7.25,7.25,6.00,1,0,2.0,5.185964912280701,5.185964912280722
+ishant sharma,3,2,0.75,ishant sharma,100.0,ishant sharma,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,12,16,1,1/16,16.00,8,12.00,0,0,0.75,0.75,0.7483333333333334
+nuwan thushara,8,2,1.6,nuwan thushara,100.0,nuwan thushara,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.75,1.6,1.5818333333333399
+naveen-ul-haq,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+jaydev unadkat,10,2,1.0,jaydev unadkat,100.0,jaydev unadkat,2023.0,3,0,9,9,9,7,128.57,0,0,1,0,0,0,3,48,92,0,0/26,0,11.5,0,0,0,1.0,1.0,1.0018333333333331
+umesh yadav,0,2,5.185964912280701,umesh yadav,100.0,umesh yadav,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,30,58,2,2/31,29.00,11.6,15.00,0,0,2.0,5.185964912280701,5.185964912280722
+rishad hossain,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+zahir khan,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+nqabayomzi peter,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+tanveer sangha,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+tabraiz shamsi,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+jeffrey vandersay,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+sachin baby,10,1,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.30099999999999844
+priyam garg,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+harnoor singh,7,1,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+r smaran,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+shashwat rawat,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+c andre siddarth,1,1,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+avneesh sudha,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+apoorv wankhade,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+yudhvir singh,9,0,0.35,yudhvir singh,100.0,yudhvir singh,2023.0,3,0,1,1,0.5,2,50,0,0,0,0,0,0,3,48,70,3,2/19,23.33,8.75,16,0,0,0.3,0.35,0.2999999999999983
+rishi dhawan,0,0,5.185964912280701,rishi dhawan,100.0,rishi dhawan,2023.0,6,1,20,19,10,12,166.67,0,0,1,1,3,0,6,42,60,1,1/20,60,8.57,42,0,0,0.3,5.185964912280701,5.185964912280722
+rajvardhan hangargekar,5,0,0.3,rajvardhan hangargekar,100.0,rajvardhan hangargekar,2023.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,36,60,3,3/36,20,10,12,0,0,0.3,0.3,0.2999999999999983
+tanush kotian,0,0,5.185964912280701,tanush kotian,100.0,tanush kotian,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,5.185964912280701,5.185964912280722
+arshin kulkarni,5,0,0.3,arshin kulkarni,100.0,arshin kulkarni,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.3,0.2999999999999983
+shams mulani,0,0,5.185964912280701,shams mulani,100.0,shams mulani,2024.0,1,1,1,1*,0,1,100,0,0,0,0,0,0,1,18,24,0,0/24,0,8,0,0,0,0.3,5.185964912280701,5.185964912280722
+shivam singh,0,0,5.185964912280701,shivam singh,100.0,shivam singh,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,5.185964912280701,5.185964912280722
+lalit yadav,0,0,5.185964912280701,lalit yadav,100.0,lalit yadav,2023.0,6,1,66,38,13.2,59,111.86,0,0,8,0,5,0,6,78,118,2,1/29,59,9.08,39,0,0,0.3,5.185964912280701,5.185964912280722
+mohammed azharuddeen,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+lr chethan,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+aryaman singh,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+urvil patel,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+sanskar rawat,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+bipin saurabh,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+tanay thyagarajan,0,1,5.185964912280701,tanay thyagarajann,97.14285714285714,tanay thyagarajann,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,5.185964912280701,5.185964912280722
+money grewal,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+ashwani kumar,6,2,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+ishan porel,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+abhilash shetty,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+akash singh,5,2,0.3,akash singh,100.0,akash singh,2023.0,6,0,0,0,0,0,0,0,0,0,0,1,0,6,114,188,5,2/40,37.60,9.89,22.80,0,0,0.3,0.3,0.2999999999999983
+akash singh,5,2,0.3,akash singh,100.0,akash singh,2023.0,6,0,0,0,0,0,0,0,0,0,0,1,0,6,114,188,5,2/40,37.60,9.89,22.80,0,0,0.3,0.3,0.2999999999999983
+gurjapneet singh,1,2,2.2,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,2.2,2.1840000000000037
+basil thampi,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+murugan ashwin,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+shreyas chavan,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+chintal gandhi,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+raghav goyal,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+jagadeesha suchith,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+roshan waghsare,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+bailapudi yeswanth,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+sediqullah atal,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+matthew breetzke,5,1,0.75,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,0.75,0.7501666666666668
+mark chapman,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,5.185964912280701,5.185964912280722
+brandon king,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+evin lewis,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+pathum nissanka,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+bhanuka rajapaksa,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+steven smith,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+gus atkinson,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+tom curran,0,0,5.185964912280701,tom curran,100.0,tom curran,2021.0,3,1,21,21,21,17,123.52,0,0,2,0,0,0,3,68,104,4,3/29,26,9.17,17,0,0,2.0,5.185964912280701,5.185964912280722
+krishnappa gowtham,0,0,5.185964912280701,krishnappa gowtham,100.0,krishnappa gowtham,2023.0,7,3,61,23,15.25,37,164.86,0,0,2,5,6,0,7,96,118,3,1/10,39.33,7.38,32,0,0,1.0,5.185964912280701,5.188953216374289
+mohammad nabi,0,0,5.185964912280701,mohammad nabi,100.0,mohammad nabi,2021.0,3,0,34,17,11.33,20,170,0,0,3,2,5,0,3,48,86,2,2/32,43.00,10.75,24.00,0,0,1.5,5.185964912280701,5.185964912280722
+gulbadin naib,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.0,5.185964912280701,5.185964912280722
+sikandar raza,0,0,5.185964912280701,sikandar raza,100.0,sikandar raza,2023.0,7,2,139,57,27.8,98,141.84,0,1,10,6,5,0,7,72,119,3,1/19,39.67,9.92,24,0,0,1.25,5.185964912280701,5.185964912280722
+mitchell santner,6,0,2.0,mitchell santner,100.0,mitchell santner,2023.0,3,2,2,1*,0,4,50,0,0,0,0,1,0,3,72,81,3,2/28,27,6.75,24,0,0,2.0,2.0,1.9963333333333337
+jayant yadav,3,0,0.75,jayant yadav,100.0,jayant yadav,2023.0,1,0,0,0,0,0,0,0,0,0,0,2,0,1,24,26,0,0/26,0,6.5,0,0,0,0.75,0.75,0.7485000000000002
+johnson charles,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+litton das,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+andre fletcher,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+tom latham,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,5.185964912280701,5.185964912280722
+ollie pope,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+kyle verreynne,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+fazalhaq farooqi,9,2,2.0,fazalhaq farooqi,100.0,fazalhaq farooqi,2023.0,4,1,1,1*,0,5,20,0,0,0,0,1,0,4,80,117,4,2/41,29.25,8.78,20,0,0,2.0,2.0,2.0
+richard gleeson,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+matt henry,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+alzarri joseph,0,2,5.185964912280701,alzarri joseph,100.0,alzarri joseph,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,46,81,1,1/43,81,10.57,46,0,0,2.0,5.185964912280701,5.185964912280722
+kwena maphaka,9,2,1.5,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,1.5,1.5168333333333346
+kuldeep sen,7,2,0.8,kuldeep sen,100.0,kuldeep sen,2023.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,18,28,0,0/8,0,9.33,0,0,0,0.75,0.8,0.7905000000000033
+reece topley,6,2,0.75,reece topley,100.0,reece topley,2023.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,12,14,1,1/14,14,7,12,0,0,0.75,0.75,0.75
+lizaad williams,6,2,0.75,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,0.75,0.75
+luke wood,0,2,5.185964912280701,luke wood,100.0,luke wood,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,12,25,0,0/25,0,12.5,0,0,0,0.75,5.185964912280701,5.18617836257312
+sachin dhas,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+leus du plooy,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.5,5.185964912280701,5.185964912280722
+ashwin hebbar,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+rohan  kunnummal,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+ayush pandey,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+akshat raghuwanshi,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+shoun roger,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.4,5.185964912280701,5.185964912280722
+virat singh,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+priyansh arya,7,0,3.8,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,3.8,3.839999999999993
+manoj bhandage,8,0,0.3,manoj bhandage,100.0,manoj bhandage,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.3,0.2999999999999983
+praveen dubey,7,0,0.3,pravin dubey,88.0,pravin dubey,2023.0,1,0,16,16,16,20,80,0,0,2,0,0,0,1,18,19,1,1/19,19.00,6.33,18.00,0,0,0.3,0.3,0.2999999999999983
+ajay mandal,2,0,0.3,ajay mandal,100.0,ajay mandal,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.3,0.2999999999999983
+prerak mankad,0,0,5.185964912280701,prerak mankad,100.0,prerak mankad,2023.0,5,2,93,64*,31.00,72,129.17,0,1,12,2,5,0,5,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+vipraj nigam,2,0,0.5,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.5,0.4981666666666671
+vicky ostwal,0,0,5.185964912280701,vicky ostwal,100.0,vicky ostwal,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,5.185964912280701,5.185964912280722
+shivalik sharma,0,0,5.185964912280701,shivalik sharma,100.0,shivalik sharma,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,5.185964912280701,5.185964912280722
+salil arora,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+dinesh bana,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+guruswamy ajitesh,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+narayan jagadeesan,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+krishnan shrijith,6,1,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+michael pepper,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.5,5.185964912280701,5.185964912280722
+vishnu solanki,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+km asif,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+akhil chaudhary,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+himanshu chauhan,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+arpit guleria,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+saranu nishanth,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+kuldip yadav,0,2,5.185964912280701,kuldeep yadav,88.0,kuldeep yadav,2024.0,1,0,1,1,1,2,50,0,0,0,0,0,0,1,24,20,2,2/20,10,5,12,0,0,0.3,5.185964912280701,5.185964912280722
+prithvi raj,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+shubham agarwal,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+jasinder singh,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+jasmer dhankhar,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+pulkit narang,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+saumy pandey,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+mohit rathee,8,2,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+himanshu singh,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+himanshu singh,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+towhid hridoy,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+mikyle louis,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+harry tector,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+rassie van der dussen,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+will young,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.25,5.185964912280701,5.185964912280722
+najibullah zadran,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+ibrahim zadran,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+sean abbott,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+jacob bethell,8,0,2.6,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.25,2.6,2.5953333333333446
+brydon carse,10,0,1.0,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.0,1.0,1.0105000000000008
+aaron hardie,7,0,1.25,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.25,1.25,1.2303333333333322
+sarfaraz khan,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+kyle mayers,0,0,5.185964912280701,kyle mayers,100.0,kyle mayers,2023.0,13,0,379,73,29.15,263,144.11,0,4,38,22,2,0,13,42,59,0,0/4,0,8.43,0,0,0,1.5,5.185964912280701,5.185964912280722
+kamindu mendis,10,0,0.75,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,0.75,0.7641666666666673
+matthew short,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+jason behrendorff,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,5.185964912280701,5.185964912280722
+dushmantha chameera,2,2,0.75,dushmantha chameera,100.0,dushmantha chameera,2022.0,12,4,43,17,10.75,28,153.57,0,0,3,3,2,0,12,264,384,9,2/17,42.67,8.73,29.33,0,0,0.75,0.75,0.7536666666666666
+nathan ellis,1,2,2.0,nathan ellis,100.0,nathan ellis,2023.0,10,0,1,1,0.5,7,14.29,0,0,0,0,2,0,10,228,339,13,4/30,26.08,8.92,17.54,1,0,1.25,2.0,2.006666666666667
+shamar joseph,5,2,0.75,shamar joseph,100.0,shamar joseph,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.75,0.75,0.7503333333333335
+josh little,0,2,5.185964912280701,joshua little,91.66666666666666,joshua little,2023.0,10,0,0,0,0,0,0,0,0,0,0,5,0,10,204,294,7,2/25,42,8.65,29.14,0,0,0.75,5.185964912280701,5.187459064327506
+shivam mavi,0,2,5.185964912280701,shivam mavi,100.0,shivam mavi,2022.0,6,1,3,2,1.5,7,42.86,0,0,0,0,4,0,6,132,227,5,1/33,45.4,10.32,26.4,0,0,0.75,5.185964912280701,5.18617836257312
+jhye richardson,0,2,5.185964912280701,jhye richardson,100.0,jhye richardson,2021.0,3,0,15,15,7.5,24,62.5,0,0,2,0,1,0,3,66,117,3,2/41,39,10.63,22,0,0,1.5,5.185964912280701,5.185964912280722
+navdeep saini,0,2,5.185964912280701,navdeep saini,100.0,navdeep saini,2023.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,36,74,3,3/40,24.67,12.33,12.00,0,0,0.75,5.185964912280701,5.18617836257312
+tanmay agarwal,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+amandeep khare,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+ayush mhatre,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+salman nizar,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+aniket verma,10,1,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.30099999999999844
+sumeet verma,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+manan vohra,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+samarth vyas,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+raj bawa,6,0,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+emanjot singh chahal,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+musheer khan,7,0,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+manvanth kumar,2,0,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+mayank rawat,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+suryansh shedge,7,0,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+hrithik shokeen,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+sonu yadav,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+rithik easwaran,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+anmol malhotra,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+pradosh ranjan paul,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+karteek sharma,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+akash singh,0,1,5.185964912280701,akash singh,100.0,akash singh,2023.0,6,0,0,0,0,0,0,0,0,0,0,1,0,6,114,188,5,2/40,37.60,9.89,22.80,0,0,0.3,5.185964912280701,5.185964912280722
+akash singh,0,1,5.185964912280701,akash singh,100.0,akash singh,2023.0,6,0,0,0,0,0,0,0,0,0,0,1,0,6,114,188,5,2/40,37.60,9.89,22.80,0,0,0.3,5.185964912280701,5.185964912280722
+tejasvi singh,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+siddarth yadav,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+saurabh dubey,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+aaqib khan,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+kulwant khejroliya,3,2,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+ankit rajpoot,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+divesh sharma,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+naman tiwari,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+prince yadav,5,2,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+kunal singh chibb,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+yuvraj chudasama,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+deepak devadiga,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+ramesh prasad,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+shivam shukla,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+himanshu singh,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+himanshu singh,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+tejpreet singh,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+qais ahmad,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+charith asalanka,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+michael bracewell,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,5.185964912280701,5.185964912280722
+gudakesh motie,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+dan mousley,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+jamie overton,1,0,1.5,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,1.5,1.5016666666666674
+dunith wellalage,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+ottneil baartman,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+xavier bartlett,7,2,0.8,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,0.8,0.7910000000000033
+dilshan madushanka,0,2,5.185964912280701,dilshan madushanka,100.0,dilshan madushanka,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.75,5.185964912280701,5.185964912280722
+adam milne,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+lungi ngidi,8,2,1.0,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.0,1.0,1.0043333333333337
+william o’rourke,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,5.185964912280701,5.185964912280722
+chetan sakariya,0,2,5.185964912280701,chetan sakariya,100.0,chetan sakariya,2023.0,2,1,4,4,4.00,6,66.67,0,0,1,0,0,0,2,48,89,3,2/53,29.67,11.13,16,0,0,0.75,5.185964912280701,5.185964912280722
+sandeep warrier,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+musaif ajaz,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+agni chopra,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+abhimanyu easwaran,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+sudip kumar gharami,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+shubham khajuria,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+akhil rawat,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+prateek yadav,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+abdul basith,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+kc cariappa,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+yuvraj chaudhary,5,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.196783625731012
+aman khan,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+sumit kumar,0,0,5.185964912280701,sumit kumar,100.0,sumit kumar,2024.0,1,0,2,2,2,9,22.22,0,0,0,0,0,0,1,8,19,0,0/19,0,14.25,0,0,0,0.3,5.185964912280701,5.187459064327506
+kamlesh nagarkoti,1,0,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+hardik raj,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+harsh tyagi,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+m ajnas,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+unmukt chand,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+tejasvi dahiya,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+sumit ghadigaonkar,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+baba indrajith,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+muhammed adnan khan,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+bhagmender lather,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+baltej singh,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+ali khan,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+ravi kumar,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+vineet panwar,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+vidyadhar patil,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+aaradhya shukla,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+abhinandan singh,8,2,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+cooper connolly,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+dushan hemantha,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+jason holder,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+karim janat,3,0,0.75,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,0.75,0.7485000000000002
+james neesham,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,5.185964912280701,5.185964912280722
+daniel sams,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,5.185964912280701,5.185964912280722
+will sutherland,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+taskin ahmed,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.0,5.185964912280701,5.185964912280722
+ben dwarshuis,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+obed mccoy,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.25,5.185964912280701,5.185964912280722
+riley meredith,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,5.185964912280701,5.185964912280722
+lance morris,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.25,5.185964912280701,5.185964912280722
+olly stone,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+daniel worrall,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,5.185964912280701,5.185964912280722
+pyla avinash,7,1,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+kiran chormale,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+ashish dahariya,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+tushar raheja,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+sarthak ranjan,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+abhijeet tomar,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+krish bhagat,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+sohraab dhaliwal,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+harsh dubey,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+ramakrishna ghosh,1,0,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+raj limbani,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+ninad rathva,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+vivrant sharma,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+shiva singh,0,0,5.185964912280701,shivam singh,95.65217391304348,shivam singh,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,5.185964912280701,5.185964912280722
+sayed irfan aftab,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+anirudh chowdhary,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+siddarth kaul,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.4,5.185964912280701,5.185964912280722
+prashant painkra,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+satyanarayana raju,6,2,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+yeddala reddy,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+zakary foulkes,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+chris green,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.0,5.185964912280701,5.185964912280722
+shakib al hasan,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.0,5.185964912280701,5.185964912280722
+mehidy hasan miraz,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.0,5.185964912280701,5.185964912280722
+wiaan mulder,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+dwaine pretorius,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+dasun shanaka,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+shoriful islam,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+blessing muzarabani,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+matthew potts,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,5.185964912280701,5.185964912280722
+tanzim hasan sakib,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+ben sears,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.0,5.185964912280701,5.185964912280722
+tim southee,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,5.185964912280701,5.185964912280722
+john turner,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,5.185964912280701,5.185964912280722
+joshua brown,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+oliver davies,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+bevon jacobs,6,1,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+atharva kale,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+abhishek nair,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+vishwanath singh,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+lone nasir,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+brandon mcmullen,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+sudhesan midhun,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+abid mushtaq,0,0,5.185964912280701,abid mushtaq,100.0,abid mushtaq,2023.449494949495,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,5.185964912280701,5.185964912280722
+mahesh pithiya,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+maramreddy reddy,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+atit sheth,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+jonty sidhu,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+mohit avasthi,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+faridoon dawoodzai,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+praful hinge,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+pankaj jaswal,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+vijay kumar,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+ashok sharma,9,2,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+mujtaba yousuf,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+ashton agar,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.25,5.185964912280701,5.185964912280722
+roston chase,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+junior dala,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+mahedi hasan,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+nangeyalia kharote,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+dan lawrence,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.0,5.185964912280701,5.185964912280722
+nathan smith,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.0,5.185964912280701,5.185964912280722
+james anderson,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.25,5.185964912280701,5.185964912280722
+kyle jamieson,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,5.185964912280701,5.185964912280722
+chris jordan,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+hasan mahmud,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+tymal mills,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+david payne,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.0,5.185964912280701,5.185964912280722
+nahid rana,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+prayas ray barman,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+jafar jamal,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+ayaz khan,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+kaushik maity,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+rituraj sharma,0,1,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+vaibhav suryavanshi,9,1,1.1,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,1.1,1.0685000000000011
+kartik chadha,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+writtick chatterjee,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+prerit dutta,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+rajneesh gurbani,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+shubhang hegde,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+saransh jain,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+ripal patel,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+akash vasisht,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+anirudh kanwar,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+shubham kapse,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+atif mushtaq,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+dipesh parwani,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+manish reddy,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+chetan sharma,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+avinash singh,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+alick athanaze,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+hilton cartwright,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+dominic drakes,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.25,5.185964912280701,5.185964912280722
+daryn dupavillon,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+matthew forde,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.25,5.185964912280701,5.185964912280722
+patrick kruger,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+lahiru kumara,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+michael neser,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+richard ngarava,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+wayne parnell,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.0,5.185964912280701,5.185964912280722
+keemo paul,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.25,5.185964912280701,5.185964912280722
+odean smith,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+andrew tye,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.75,5.185964912280701,5.185964912280722
+ajay ahlawat,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.4,5.185964912280701,5.185964912280722
+corbin bosch,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+mayank gusain,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+mukhtar hussain,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+girinath reddy,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+jalaj saxena,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.4,5.185964912280701,5.185964912280722
+yajas sharma,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+sanjay yadav,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+vishal godara,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+eshan malinga,10,2,1.2,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,1.2,1.2038333333333293
+samarth nagaraj,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+abhishek saini,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+dumindu sewmina,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+pradyuman singh,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+vasu vats,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+umang kumar,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+mohamed ali,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+atharva ankolekar,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+vaisakh chandran,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+auqib nabi,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+rohit rayudu,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+uday saharan,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+ayush vartak,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+baba aparajith,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+sumit beniwal,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+nishunk birla,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+digvijay deshmukh,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+lakshay jain,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+duan jansen,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+kritagya singh,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+p vignesh,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+sabhay chadha,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+benny howell,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+hemanth kumar,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+rohan rana,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+bharat sharma,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+pratham singh,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+tripurana vijay,2,0,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+ravi kumar yadav,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+arjun azad,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+abhay choudhary,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+gaurav gambhir,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+shubham garhwal,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+tejasvi jaiswal,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+sairaj patil,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+madhav tiwari,2,0,0.4,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.4,0.3851666666666678
+kamal tripathi,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+prashant chauhan,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+yash dabas,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+dhruv kaushik,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+khrievitso kense,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+akash parkar,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+vignesh puthur,6,0,0.3,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,0.3,0.2999999999999983
+tripuresh singh,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+vijay yadav,0,0,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+jofra archer,9,2,12.5,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,12.5,12.441166666666666
+saurabh netravalkar,0,2,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+hardik tamore,0,3,5.185964912280701,akash singh,99.49190377741178,akash singh,2023.449494949495,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,5.185964912280701,5.185964912280722
+daryl mitchell,0,0,5.185964912280701,daryl mitchell,100.0,daryl mitchell,2024.0,2,1,30,22,30,26,115.38,0,0,1,2,0,0,2,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722
+daryl mitchell,0,0,5.185964912280701,daryl mitchell,100.0,daryl mitchell,2024.0,2,1,30,22,30,26,115.38,0,0,1,2,0,0,2,0,0,0,0,0,0,0,0,0,2.0,5.185964912280701,5.185964912280722

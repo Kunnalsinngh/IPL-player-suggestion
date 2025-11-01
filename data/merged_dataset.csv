@@ -1,0 +1,630 @@
+Players,Team,Type,Base,Sold,Best_Match,Match_Score,Player_Name,Year,Matches_Batted,Not_Outs,Runs_Scored,Highest_Score,Batting_Average,Balls_Faced,Batting_Strike_Rate,Centuries,Half_Centuries,Fours,Sixes,Catches_Taken,Stumpings,Matches_Bowled,Balls_Bowled,Runs_Conceded,Wickets_Taken,Best_Bowling_Match,Bowling_Average,Economy_Rate,Bowling_Strike_Rate,Four_Wicket_Hauls,Five_Wicket_Hauls,Base_numeric,Sold_numeric
+virat kohli,RCB,BAT,-,21.00,virat kohli,100.0,virat kohli,2024.0,2,0,98,77,49,69,142.03,0,1,11,3,2,0,2,0,0,0,0,0,0,0,0,0,,21.0
+rajat patidar,RCB,BAT,-,11.00,rajat patidar,100.0,rajat patidar,2024.0,2,0,18,18,9,21,85.71,0,0,1,1,2,0,2,0,0,0,0,0,0,0,0,0,,11.0
+yash dayal,RCB,BOWL,-,5.00,yash dayal,100.0,yash dayal,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,42,51,2,1/23,25.5,7.29,21,0,0,,5.0
+jasprit bumrah,MI,BOWL,-,18.00,jasprit bumrah,100.0,jasprit bumrah,2024.0,1,1,1,1*,0,1,100,0,0,0,0,0,0,1,24,14,3,3/14,4.67,3.5,8,0,0,,18.0
+suryakumar yadav,MI,BAT,-,16.35,suryakumar yadav,100.0,suryakumar yadav,2023.0,16,2,605,103*,43.21,334,181.14,1,5,65,28,6,0,16,0,0,0,0,0,0,0,0,0,,16.35
+hardik pandya,MI,AR,-,16.35,hardik pandya,100.0,hardik pandya,2024.0,1,0,11,11,11,4,275,0,0,1,1,1,0,1,18,30,0,0/30,0,10.00,0,0,0,,16.35
+rohit sharma,MI,BAT,-,16.30,rohit sharma,100.0,rohit sharma,2024.0,1,0,43,43,43,29,148.28,0,0,7,1,1,0,1,0,0,0,0,0,0,0,0,0,,16.3
+tilak varma,MI,AR,-,8.00,n. tilak varma,88.0,n. tilak varma,2024.0,1,0,25,25,25,19,131.58,0,0,1,1,2,0,1,0,0,0,0,0,0,0,0,0,,8.0
+heinrich klaasen,SRH,BAT,-,23.00,heinrich klaasen,100.0,heinrich klaasen,2024.0,1,0,63,63,63,29,217.24,0,1,0,8,0,0,1,0,0,0,0,0,0,0,0,0,,23.0
+pat cummins,SRH,AR,-,18.00,pat cummins,100.0,pat cummins,2024.0,1,1,0,0*,0,1,0,0,0,0,0,1,0,1,24,32,1,1/32,32,8,24,0,0,,18.0
+abhishek sharma,SRH,AR,-,14.00,abhishek sharma,100.0,abhishek sharma,2024.0,1,0,32,32,32,19,168.42,0,0,4,2,0,0,1,0,0,0,0,0,0,0,0,0,,14.0
+travis head,SRH,BAT,-,14.00,travis head,100.0,travis head,2017.0,7,2,151,75*,30.2,108,139.81,0,1,9,6,2,0,7,48,81,2,2/30,40.50,10.12,24.00,0,0,,14.0
+nitish kumar reddy,SRH,AR,-,6.00,nitish kumar reddy,100.0,nitish kumar reddy,2023.0,2,0,0,0,0,0,0,0,0,0,0,1,0,2,30,54,0,0/19,0,10.8,0,0,0,,6.0
+ruturaj gaikwad,CSK,BAT,-,18.00,ruturaj gaikwad,100.0,ruturaj gaikwad,2024.0,2,0,61,46,30.5,51,119.61,0,0,8,1,0,0,2,0,0,0,0,0,0,0,0,0,,18.0
+ravindra jadeja,CSK,AR,-,18.00,ravindra jadeja,100.0,ravindra jadeja,2024.0,2,1,25,25*,0,17,147.06,0,0,0,1,0,0,2,24,21,0,0/21,0,5.25,0,0,0,,18.0
+matheesha pathirana,CSK,BOWL,-,13.00,matheesha pathirana,100.0,matheesha pathirana,2023.0,12,0,0,0,0,0,0,0,0,0,0,4,0,12,278,371,19,3/15,19.53,8.01,14.63,0,0,,13.0
+shivam dube,CSK,AR,-,12.00,shivam dube,100.0,shivam dube,2024.0,2,2,70,36*,0,42,166.67,0,0,5,5,0,0,2,0,0,0,0,0,0,0,0,0,,12.0
+ms dhoni,CSK,BAT,-,4.00,ms dhoni,100.0,ms dhoni,2024.0,2,0,0,0,0,0,0,0,0,0,0,2,0,2,0,0,0,0,0,0,0,0,0,,4.0
+axar patel,DC,AR,-,16.50,axar patel,100.0,axar patel,2024.0,1,0,21,21,21,13,161.54,0,0,2,1,0,0,1,24,25,0,0/25,0,6.25,0,0,0,,16.5
+kuldeep yadav,DC,BOWL,-,13.25,kuldeep yadav,100.0,kuldeep yadav,2024.0,1,0,1,1,1,2,50,0,0,0,0,0,0,1,24,20,2,2/20,10,5,12,0,0,,13.25
+tristan stubbs,DC,BAT,-,10.00,tristan stubbs,100.0,tristan stubbs,2024.0,1,0,5,5,5,8,62.5,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,,10.0
+abishek porel,DC,BAT,-,4.00,abishek porel,100.0,abishek porel,2024.0,1,1,32,32*,0,10,320,0,0,4,2,0,0,1,0,0,0,0,0,0,0,0,0,,4.0
+rinku singh,KKR,BAT,-,13.00,rinku singh,100.0,rinku singh,2024.0,1,0,23,23,23,15,153.33,0,0,3,0,2,0,1,0,0,0,0,0,0,0,0,0,,13.0
+varun chakravarthy,KKR,AR,-,12.00,varun chakaravarthy,97.2972972972973,varun chakaravarthy,2024.0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,24,55,1,1/55,55,13.75,24,0,0,,12.0
+sunil narine,KKR,BOWL,-,12.00,sunil narine,100.0,sunil narine,2024.0,1,0,2,2,2,4,50,0,0,0,0,0,0,1,24,19,1,1/19,19,4.75,24,0,0,,12.0
+andre russell,KKR,AR,-,12.00,andre russell,100.0,andre russell,2024.0,1,1,64,64*,0,25,256,0,1,3,7,0,0,1,12,25,2,2/25,12.50,12.5,6.00,0,0,,12.0
+harshit rana,KKR,BOWL,-,4.00,harshit rana,100.0,harshit rana,2024.0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,24,33,3,3/33,11,8.25,8,0,0,,4.0
+ramandeep singh,KKR,AR,-,4.00,ramandeep singh,100.0,ramandeep singh,2024.0,1,0,35,35,35,17,205.88,0,0,1,4,0,0,1,0,0,0,0,0,0,0,0,0,,4.0
+sanju samson,RR,BAT,-,18.00,sanju samson,100.0,sanju samson,2024.0,1,1,82,82*,0,52,157.69,0,1,3,6,0,0,1,0,0,0,0,0,0,0,0,0,,18.0
+yashasvi jaiswal,RR,AR,-,18.00,yashasvi jaiswal,100.0,yashasvi jaiswal,2024.0,1,0,24,24,24,12,200,0,0,3,1,0,0,1,0,0,0,0,0,0,0,0,0,,18.0
+riyan parag,RR,AR,-,14.00,riyan parag,100.0,riyan parag,2024.0,1,0,43,43,43,29,148.28,0,0,1,3,0,0,1,0,0,0,0,0,0,0,0,0,,14.0
+dhruv jurel,RR,BAT,-,14.00,dhruv jurel,100.0,dhruv jurel,2024.0,1,1,20,20*,0,12,166.67,0,0,1,1,3,0,1,0,0,0,0,0,0,0,0,0,,14.0
+shimron hetmyer,RR,BAT,-,11.00,shimron hetmyer,100.0,shimron hetmyer,2024.0,1,0,5,5,5,7,71.43,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,,11.0
+sandeep sharma,RR,BOWL,-,4.00,sandeep sharma,100.0,sandeep sharma,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,18,22,1,1/22,22,7.33,18,0,0,,4.0
+rashid khan,GT,BOWL,-,18.00,rashid khan,100.0,rashid khan,2024.0,1,1,4,4*,0,3,133.33,0,0,0,0,1,0,2,42,57,1,1/34,57,8.14,42,0,0,,18.0
+shubman gill,GT,BAT,-,16.50,shubman gill,100.0,shubman gill,2024.0,1,0,31,31,31,22,140.91,0,0,3,1,0,0,1,0,0,0,0,0,0,0,0,0,,16.5
+sai sudharsan,GT,AR,-,8.50,b. sai sudharsan,89.65517241379311,b. sai sudharsan,2024.0,1,0,45,45,45,39,115.38,0,0,3,1,0,0,1,0,0,0,0,0,0,0,0,0,,8.5
+rahul tewatia,GT,AR,-,4.00,rahul tewatia,100.0,rahul tewatia,2024.0,1,0,22,22,22,15,146.67,0,0,2,1,1,0,1,0,0,0,0,0,0,0,0,0,,4.0
+m shahrukh khan,GT,AR,-,4.00,shahrukh khan,92.85714285714286,shahrukh khan,2023.0,14,6,156,41*,22.29,94,165.96,0,0,13,9,7,0,14,0,0,0,0,0,0,0,0,0,,4.0
+nicholas pooran,LSG,BAT,-,21.00,nicholas pooran,100.0,nicholas pooran,2024.0,1,1,64,64*,0,41,156.1,0,1,4,4,0,0,1,0,0,0,0,0,0,0,0,0,,21.0
+ravi bishnoi,LSG,BOWL,-,11.00,ravi bishnoi,100.0,ravi bishnoi,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,24,38,1,1/38,38,9.5,24,0,0,,11.0
+mayank yadav,LSG,BOWL,-,11.00,mayank yadav,100.0,mayank yadav,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,,11.0
+mohsin khan,LSG,BOWL,-,4.00,mohsin khan,100.0,mohsin khan,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,24,45,1,1/45,45,11.25,24,0,0,,4.0
+ayush badoni,LSG,AR,-,4.00,ayush badoni,100.0,ayush badoni,2024.0,1,0,1,1,1,5,20,0,0,0,0,0,0,1,6,6,0,0/6,0,6.00,0,0,0,,4.0
+shashank singh,PBKS,AR,-,5.50,shashank singh,100.0,shashank singh,2024.0,2,1,21,21*,21,9,233.33,0,0,1,2,1,0,2,0,0,0,0,0,0,0,0,0,,5.5
+prabhsimran singh,PBKS,BAT,-,4.00,prabhsimran singh,100.0,prabhsimran singh,2024.0,2,0,51,26,25.5,34,150,0,0,7,2,0,0,2,0,0,0,0,0,0,0,0,0,,4.0
+jos buttler,GT,BAT,2.00,15.75,jos buttler,100.0,jos buttler,2024.0,1,0,11,11,11,9,122.22,0,0,2,0,1,0,1,0,0,0,0,0,0,0,0,0,2.0,15.75
+shreyas iyer,PBKS,BAT,2.00,26.75,shreyas iyer,100.0,shreyas iyer,2024.0,1,0,0,0,0,2,0,0,0,0,0,1,0,1,0,0,0,0,0,0,0,0,0,2.0,26.75
+rishabh pant,LSG,BAT,2.00,27.00,rishabh pant,100.0,rishabh pant,2024.0,1,0,18,18,18,13,138.46,0,0,2,0,1,1,1,0,0,0,0,0,0,0,0,0,2.0,27.0
+kagiso rabada,GT,BOWL,2.00,10.75,kagiso rabada,100.0,kagiso rabada,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,48,59,3,2/23,19.67,7.38,16,0,0,2.0,10.75
+arshdeep singh,PBKS,BOWL,2.00,18.00,arshdeep singh,100.0,arshdeep singh,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,44,68,2,2/28,34,9.27,22,0,0,2.0,18.0
+mitchell starc,DC,BOWL,2.00,11.75,mitchell starc,100.0,mitchell starc,2024.0,1,1,6,6*,0,3,200,0,0,1,0,0,0,1,24,53,0,0/53,0,13.25,0,0,0,2.0,11.75
+yuzvendra chahal,PBKS,BOWL,2.00,18.00,yuzvendra chahal,100.0,yuzvendra chahal,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,18,25,1,1/25,25.00,8.33,18.00,0,0,2.0,18.0
+liam livingstone,RCB,AR,2.00,8.75,liam livingstone,100.0,liam livingstone,2024.0,2,1,55,38*,55,34,161.76,0,0,3,4,0,0,2,0,0,0,0,0,0,0,0,0,2.0,8.75
+david miller,LSG,BAT,1.50,7.50,david miller,100.0,david miller,2024.0,1,0,12,12,12,11,109.09,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,1.5,7.5
+kl rahul,DC,BAT,2.00,14.00,kl rahul,100.0,kl rahul,2024.0,1,0,58,58,58,44,131.82,0,1,4,2,2,0,1,0,0,0,0,0,0,0,0,0,2.0,14.0
+mohammed shami,SRH,BOWL,2.00,10.00,mohammad shami,92.85714285714286,mohammad shami,2021.0,14,3,13,9*,13,17,76.47,0,0,0,0,1,0,14,316,395,19,3/21,20.78,7.5,16.63,0,0,2.0,10.0
+mohammed siraj,GT,BOWL,2.00,12.25,mohammed siraj,100.0,mohammed siraj,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,48,64,2,2/26,32,8,24,0,0,2.0,12.25
+harry brook,DC,BAT,2.00,6.25,harry brook,100.0,harry brook,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,2.0,6.25
+devon conway,CSK,BAT,2.00,6.25,devon conway,100.0,devon conway,2023.0,16,2,672,92*,51.69,481,139.71,0,6,77,18,6,0,16,0,0,0,0,0,0,0,0,0,2.0,6.25
+jake fraser-mcgurk,DC,BAT,2.00,9.00,jake fraser-mcgurk,100.0,jake fraser-mcgurk,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,2.0,9.0
+aiden markram,LSG,BAT,2.00,2.00,aiden markram,100.0,aiden markram,2024.0,1,0,18,18,18,13,138.46,0,0,2,0,1,0,1,0,0,0,0,0,0,0,0,0,2.0,2.0
+devdutt padikkal,RCB,BAT,2.00,2.00,devdutt padikkal,100.0,devdutt padikkal,2024.0,1,0,0,0,0,3,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,2.0
+rahul tripathi,CSK,BAT,0.75,3.40,rahul tripathi,100.0,rahul tripathi,2024.0,1,0,20,20,20,20,100,0,0,0,1,1,0,1,0,0,0,0,0,0,0,0,0,0.75,3.4
+david warner,-,BAT,2.00,Unsold,david warner,100.0,david warner,2024.0,1,0,29,29,29,21,138.1,0,0,3,2,1,0,1,0,0,0,0,0,0,0,0,0,2.0,
+ravichandran ashwin,CSK,AR,2.00,9.75,ravichandran ashwin,100.0,ravichandran ashwin,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,24,35,1,1/35,35,8.75,24,0,0,2.0,9.75
+venkatesh iyer,KKR,AR,2.00,23.75,venkatesh iyer,100.0,venkatesh iyer,2024.0,1,0,7,7,7,5,140,0,0,1,0,1,0,1,0,0,0,0,0,0,0,0,0,2.0,23.75
+mitchell marsh,LSG,AR,2.00,3.40,mitchell marsh,100.0,mitchell marsh,2024.0,1,0,20,20,20,12,166.67,0,0,2,2,0,0,1,24,52,0,0/52,0,13,0,0,0,2.0,3.4
+glenn maxwell,PBKS,AR,2.00,4.20,glenn maxwell,100.0,glenn maxwell,2024.0,2,0,3,3,1.5,6,50,0,0,0,0,1,0,2,24,36,2,2/29,18.00,9,12.00,0,0,2.0,4.2
+harshal patel,SRH,AR,2.00,8.00,harshal patel,100.0,harshal patel,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,48,92,3,2/47,30.67,11.5,16,0,0,2.0,8.0
+rachin ravindra,CSK,AR,1.50,4.00,rachin ravindra,100.0,rachin ravindra,2024.0,2,0,83,46,41.5,35,237.14,0,0,9,6,2,0,2,0,0,0,0,0,0,0,0,0,1.5,4.0
+marcus stoinis,PBKS,AR,2.00,11.00,marcus stoinis,100.0,marcus stoinis,2024.0,1,0,3,3,3,4,75,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,11.0
+jonny bairstow,-,BAT,2.00,Unsold,jonny bairstow,100.0,jonny bairstow,2024.0,2,0,17,9,8.5,9,188.89,0,0,4,0,1,0,2,0,0,0,0,0,0,0,0,0,2.0,
+quinton de kock,KKR,BAT,2.00,3.60,quinton de kock,100.0,quinton de kock,2024.0,1,0,4,4,4,5,80,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,3.6
+rahmanullah gurbaz,KKR,BAT,2.00,2.00,rahmanullah gurbaz,100.0,rahmanullah gurbaz,2023.0,11,0,227,81,20.64,170,133.53,0,2,17,15,10,0,11,0,0,0,0,0,0,0,0,0,2.0,2.0
+ishan kishan,SRH,BAT,2.00,11.25,ishan kishan,100.0,ishan kishan,2024.0,1,0,0,0,0,4,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,11.25
+phil salt,RCB,BAT,2.00,11.50,phil salt,100.0,phil salt,2024.0,1,0,54,54,54,40,135,0,1,3,3,0,0,1,0,0,0,0,0,0,0,0,0,2.0,11.5
+jitesh sharma,RCB,BAT,1.00,11.00,jitesh sharma,100.0,jitesh sharma,2024.0,2,0,36,27,18,29,124.14,0,0,2,2,4,0,2,0,0,0,0,0,0,0,0,0,1.0,11.0
+khaleel ahmed,CSK,BOWL,2.00,4.80,khaleel ahmed,100.0,khaleel ahmed,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,24,43,2,2/43,21.50,10.75,12.00,0,0,2.0,4.8
+trent boult,MI,BOWL,2.00,12.50,trent boult,100.0,trent boult,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,24,35,2,2/35,17.5,8.75,12,0,0,2.0,12.5
+josh hazlewood,RCB,BOWL,2.00,12.50,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,12.5
+avesh khan,LSG,BOWL,2.00,9.75,avesh khan,100.0,avesh khan,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,18,21,0,0/21,0,7,0,0,0,2.0,9.75
+prasidh krishna,GT,BOWL,2.00,9.50,prasidh krishna,100.0,prasidh krishna,2022.0,17,2,6,4*,6,12,50,0,0,0,0,2,0,17,399,551,19,3/22,29,8.29,21,0,0,2.0,9.5
+t natarajan,DC,BOWL,2.00,10.75,t natarajan,100.0,t natarajan,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,24,32,3,3/32,10.67,8,8,0,0,2.0,10.75
+anrich nortje,KKR,BOWL,2.00,6.50,anrich nortje,100.0,anrich nortje,2023.0,10,4,37,23*,12.33,29,127.59,0,0,6,0,2,0,10,240,364,10,2/20,36.4,9.1,24,0,0,2.0,6.5
+noor ahmad,CSK,BOWL,2.00,10.00,noor ahmad,100.0,noor ahmad,2023.0,13,1,8,7*,4,9,88.89,0,0,1,0,2,0,13,283,369,16,3/37,23.06,7.82,17.69,0,0,2.0,10.0
+rahul chahar,SRH,BOWL,1.00,3.20,rahul chahar,100.0,rahul chahar,2024.0,2,0,0,0,0,0,0,0,0,0,0,1,0,2,30,49,1,1/33,49,9.8,30,0,0,1.0,3.2
+wanindu hasaranga,RR,BOWL,2.00,5.25,wanindu hasaranga,100.0,wanindu hasaranga,2023.0,8,3,33,12*,16.5,28,117.86,0,0,3,0,0,0,8,174,258,9,2/24,28.67,8.9,19.33,0,0,2.0,5.25
+waqar salamkheil,-,BOWL,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+maheesh theekshana,RR,BOWL,2.00,4.40,maheesh theekshana,100.0,maheesh theekshana,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,24,36,0,0/36,0,9,0,0,0,2.0,4.4
+adam zampa,SRH,BOWL,2.00,2.40,adam zampa,100.0,adam zampa,2020.0,0,0,0,0,0,0,0,0,0,0,0,0,0,3,66,92,2,1/12,46,8.36,33,0,0,2.0,2.4
+yash dhull,-,BAT,0.30,Unsold,yash dhull,100.0,yash dhull,2023.0,4,0,16,13,5.33,23,69.57,0,0,1,0,2,0,4,0,0,0,0,0,0,0,0,0,0.3,
+abhinav manohar,SRH,BAT,0.30,3.20,abhinav manohar,100.0,abhinav manohar,2023.0,9,0,114,42,19,83,137.35,0,0,6,7,4,0,9,0,0,0,0,0,0,0,0,0,0.3,3.2
+karun nair,DC,BAT,0.30,0.50,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.5
+angkrish raghuvanshi,KKR,BAT,0.30,3.00,angkrish raghuvanshi,100.0,angkrish raghuvanshi,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,3.0
+anmolpreet singh,-,BAT,0.30,Unsold,anmolpreet singh,100.0,anmolpreet singh,2023.0,4,0,105,36,26.25,82,128.05,0,0,15,2,1,0,4,0,0,0,0,0,0,0,0,0,0.3,
+atharva taide,SRH,BAT,0.30,0.30,atharva taide,100.0,atharva taide,2023.0,7,0,186,66,26.57,129,144.19,0,2,20,6,5,0,7,0,0,0,0,0,0,0,0,0,0.3,0.3
+nehal wadhera,PBKS,BAT,0.30,4.20,nehal wadhera,100.0,nehal wadhera,2023.0,14,1,241,64,26.78,166,145.18,0,2,23,12,4,0,14,0,0,0,0,0,0,0,0,0,0.3,4.2
+harpreet brar,PBKS,AR,0.30,1.50,harpreet brar,100.0,harpreet brar,2024.0,2,2,4,2*,0,4,100,0,0,0,0,2,0,2,42,27,3,2/13,9.00,3.86,14.00,0,0,0.3,1.5
+naman dhir,MI,AR,0.30,5.25,naman dhir,100.0,naman dhir,2024.0,1,0,20,20,20,10,200,0,0,3,1,1,0,1,6,13,0,0/13,0,13,0,0,0,0.3,5.25
+mahipal lomror,GT,AR,0.50,1.70,mahipal lomror,100.0,mahipal lomror,2024.0,1,1,17,17*,0,8,212.5,0,0,2,1,0,0,1,0,0,0,0,0,0,0,0,0,0.5,1.7
+sameer rizvi,DC,AR,0.30,0.95,sameer rizvi,100.0,sameer rizvi,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,0,0,0,0,0,0,0,0,0,0.3,0.95
+abdul samad,LSG,AR,0.30,4.20,abdul samad,100.0,abdul samad,2024.0,1,0,15,15,15,11,136.36,0,0,1,1,0,0,1,0,0,0,0,0,0,0,0,0,0.3,4.2
+vijay shankar,CSK,AR,0.30,1.20,vijay shankar,100.0,vijay shankar,2024.0,1,1,6,6*,0,5,120,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,1.2
+ashutosh sharma,DC,AR,0.30,3.80,ashutosh sharma,100.0,ashutosh sharma,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,3.8
+nishant sindhu,GT,AR,0.30,0.30,nishant sindhu,100.0,nishant sindhu,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.3
+utkarsh singh,-,AR,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+aryan juyal,LSG,BAT,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+kumar kushagra,GT,BAT,0.30,0.65,kumar kushagra,100.0,kumar kushagra,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.65
+robin minz,MI,BAT,0.30,0.65,robin minz,100.0,robin minz,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.65
+anuj rawat,GT,BAT,0.30,0.30,anuj rawat,100.0,anuj rawat,2024.0,2,0,59,48,29.5,39,151.28,0,0,5,3,4,0,2,0,0,0,0,0,0,0,0,0,0.3,0.3
+luvnith sisodia,KKR,BAT,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+vishnu vinod,PBKS,BAT,0.30,0.95,vishnu vinod,100.0,vishnu vinod,2023.0,3,0,37,30,12.33,31,119.35,0,0,2,2,1,0,3,0,0,0,0,0,0,0,0,0,0.3,0.95
+upendra yadav,-,BAT,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+vaibhav arora,KKR,BOWL,0.30,1.80,vaibhav arora,100.0,vaibhav arora,2023.0,5,2,3,2*,0,2,150,0,0,0,0,3,0,5,96,146,5,2/30,29.2,9.13,19.2,0,0,0.3,1.8
+rasikh salam,RCB,BOWL,0.30,6.00,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,6.0
+akash madhwal,RR,BOWL,0.30,1.20,akash madhwal,100.0,akash madhwal,2023.0,8,0,0,0,0,0,0,0,0,0,0,0,0,8,153,219,14,5/5,15.64,8.59,10.93,1,1,0.3,1.2
+mohit sharma,DC,BOWL,0.50,2.20,mohit sharma,100.0,mohit sharma,2024.0,1,0,0,0,0,0,0,0,0,0,0,1,0,2,30,39,2,2/32,19.5,7.8,15,0,0,0.5,2.2
+simarjeet singh,SRH,BOWL,0.30,1.50,simarjeet singh,100.0,simarjeet singh,2022.0,6,2,7,3*,7,8,87.5,0,0,0,0,1,0,6,108,138,4,2/27,34.5,7.67,27,0,0,0.3,1.5
+yash thakur,PBKS,BOWL,0.40,1.60,yash thakur,100.0,yash thakur,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,18,43,0,0/43,0,14.33,0,0,0,0.4,1.6
+kartik tyagi,-,BOWL,0.30,Unsold,kartik tyagi,100.0,kartik tyagi,2023.0,3,0,0,0,0,0,0,0,0,0,0,0,0,3,37,92,1,1/30,92,14.92,37,0,0,0.3,
+vijaykumar vyshak,PBKS,BOWL,0.30,1.80,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,1.8
+piyush chawla,-,BOWL,0.50,Unsold,piyush chawla,100.0,piyush chawla,2024.0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,18,31,1,1/31,31,10.33,18,0,0,0.5,
+shreyas gopal,CSK,BOWL,0.30,0.30,shreyas gopal,100.0,shreyas gopal,2022.0,1,1,9,9*,0,7,128.57,0,0,2,0,0,0,1,18,34,1,1/34,34.00,11.33,18.00,0,0,0.3,0.3
+mayank markande,KKR,BOWL,0.30,0.30,mayank markande,100.0,mayank markande,2024.0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,24,39,2,2/39,19.50,9.75,12.00,0,0,0.3,0.3
+suyash sharma,RCB,BOWL,0.30,2.60,suyash sharma,100.0,suyash sharma,2024.0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,12,18,0,0/18,0,9,0,0,0,0.3,2.6
+karn sharma,MI,BOWL,0.50,0.50,karn sharma,100.0,karn sharma,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,12,24,1,1/24,24.00,12,12.00,0,0,0.5,0.5
+kumar kartikeya,RR,BOWL,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+manav suthar,GT,BOWL,0.30,0.30,manav suthar,100.0,manav suthar,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.3
+mayank agarawal,-,BAT,1.00,Unsold,mayank agarwal,96.55172413793103,mayank agarwal,2024.0,1,0,32,32,32,21,152.38,0,0,4,1,0,0,1,0,0,0,0,0,0,0,0,0,1.0,
+faf du plessis,DC,BAT,2.00,2.00,faf du plessis,100.0,faf du plessis,2024.0,2,0,38,35,19,30,126.67,0,0,8,0,0,0,2,0,0,0,0,0,0,0,0,0,2.0,2.0
+glenn phillips,GT,BAT,2.00,2.00,glenn phillips,100.0,glenn phillips,2023.0,5,0,39,25,7.8,22,177.27,0,0,2,4,2,0,5,18,20,1,1/10,20,6.67,18,0,0,2.0,2.0
+rovman powell,KKR,BAT,1.50,1.50,rovman powell,100.0,rovman powell,2023.0,3,0,7,4,2.33,9,77.78,0,0,1,0,0,0,3,12,18,1,1/18,18.00,9,12.00,0,0,1.5,1.5
+ajinkya rahane,KKR,BAT,1.50,1.50,ajinkya rahane,100.0,ajinkya rahane,2024.0,2,0,39,27,19.5,31,125.81,0,0,0,2,0,0,2,0,0,0,0,0,0,0,0,0,1.5,1.5
+prithvi shaw,-,BAT,0.75,Unsold,prithvi shaw,100.0,prithvi shaw,2023.0,8,0,106,54,13.25,85,124.71,0,1,16,1,1,0,8,0,0,0,0,0,0,0,0,0,0.75,
+kane williamson,-,BAT,2.00,Unsold,kane williamson,100.0,kane williamson,2023.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,
+sam curran,CSK,AR,2.00,2.40,sam curran,100.0,sam curran,2024.0,2,0,86,63,43,64,134.38,0,1,9,1,1,0,2,24,40,1,1/30,40,10,24,0,0,2.0,2.4
+marco jansen,PBKS,AR,1.25,7.00,marco jansen,100.0,marco jansen,2024.0,1,1,1,1*,0,1,100,0,0,0,0,2,0,1,18,40,0,0/40,0,13.33,0,0,0,1.25,7.0
+daryl mitchell,-,AR,2.00,Unsold,daryl mitchell,100.0,daryl mitchell,2024.0,2,1,30,22,30,26,115.38,0,0,1,2,0,0,2,0,0,0,0,0,0,0,0,0,2.0,
+daryl mitchell,-,AR,2.00,Unsold,daryl mitchell,100.0,daryl mitchell,2024.0,2,1,30,22,30,26,115.38,0,0,1,2,0,0,2,0,0,0,0,0,0,0,0,0,2.0,
+krunal pandya,RCB,AR,2.00,5.75,krunal pandya,100.0,krunal pandya,2024.0,1,1,3,3*,0,5,60,0,0,0,0,1,0,1,24,19,0,0/19,0,4.75,0,0,0,2.0,5.75
+nitish rana,RR,AR,1.50,4.20,nitish rana,100.0,nitish rana,2024.0,1,0,9,9,9,11,81.82,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,4.2
+washington sundar,GT,AR,2.00,3.20,washington sundar,100.0,washington sundar,2023.0,7,1,60,24*,15,60,100,0,0,6,0,2,0,7,106,146,3,3/28,48.67,8.26,35.33,0,0,2.0,3.2
+shardul thakur,-,AR,2.00,Unsold,shardul thakur,100.0,shardul thakur,2023.0,11,2,113,68,14.13,70,161.43,0,1,13,4,4,0,11,126,220,7,2/23,31.43,10.48,18,0,0,2.0,
+srikar bharat,-,BAT,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+alex carey,-,BAT,1.00,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,
+donovan ferreira,DC,BAT,0.75,0.75,donovan ferreira,100.0,donovan ferreira,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.75,0.75
+shai hope,-,BAT,1.25,Unsold,shai hope,100.0,shai hope,2024.0,1,0,33,33,33,25,132,0,0,2,2,0,0,1,0,0,0,0,0,0,0,0,0,1.25,
+josh inglis,PBKS,BAT,2.00,2.60,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,2.6
+ryan rickelton,MI,BAT,1.00,1.00,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0
+deepak chahar,MI,BOWL,2.00,9.25,deepak chahar,100.0,deepak chahar,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,24,37,1,1/37,37.00,9.25,24.00,0,0,2.0,9.25
+gerald coetzee,GT,BOWL,1.25,2.40,gerald coetzee,100.0,gerald coetzee,2024.0,1,0,1,1,1,3,33.33,0,0,0,0,0,0,1,24,27,2,2/27,13.5,6.75,12,0,0,1.25,2.4
+akash deep,LSG,BOWL,1.00,8.00,akash deep,100.0,akash deep,2023.0,2,0,17,17,17,8,212.5,0,0,2,1,1,0,2,30,59,1,1/29,59,11.8,30,0,0,1.0,8.0
+tushar deshpande,RR,BOWL,1.00,6.50,tushar deshpande,100.0,tushar deshpande,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,24,47,0,0/47,0,11.75,0,0,0,1.0,6.5
+lockie ferguson,PBKS,BOWL,2.00,2.00,lockie ferguson,100.0,lockie ferguson,2023.0,3,0,0,0,0,0,0,0,0,0,0,0,0,3,46,96,1,1/19,96,12.52,46,0,0,2.0,2.0
+bhuvneshwar kumar,RCB,BOWL,2.00,10.75,bhuvneshwar kumar,100.0,bhuvneshwar kumar,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,24,51,0,0/51,0,12.75,0,0,0,2.0,10.75
+mukesh kumar,DC,BOWL,2.00,8.00,mukesh kumar,100.0,mukesh kumar,2023.0,10,3,7,6*,0,9,77.78,0,0,0,0,3,0,10,186,326,7,2/30,46.57,10.52,26.57,0,0,2.0,8.0
+am ghazanfar,MI,BOWL,0.75,4.80,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,4.8
+akeal hosein,-,BOWL,1.50,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.5,
+keshav maharaj,-,BOWL,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+mujeeb ur rahman,-,BOWL,2.00,Unsold,mujeeb ur rahman,100.0,mujeeb ur rahman,2021.0,1,1,1,1*,0,1,100,0,0,0,0,0,0,1,24,29,2,2/29,14.50,7.25,12.00,0,0,2.0,
+adil rashid,-,BOWL,2.00,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+vijayakanth viyaskanth,-,BOWL,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+ricky bhui,-,BAT,0.30,TBA,ricky bhui,100.0,ricky bhui,2024.0,1,0,3,3,3,7,42.86,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,0.3,
+swastik chikara,RCB,BAT,0.30,0.30,swastik chhikara,96.7741935483871,swastik chhikara,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.3
+aarya desai,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+shubham dubey,RR,BAT,0.30,0.80,shubham dubey,100.0,shubham dubey,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.8
+madhav kaushik,-,BAT,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+pukhraj mann,-,BAT,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+shaik rasheed,CSK,BAT,0.30,0.30,shaik rasheed,100.0,shaik rasheed,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.3
+himmat singh,LSG,BAT,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+mayank dagar,-,AR,0.30,Unsold,mayank dagar,100.0,mayank dagar,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,30,40,0,0/6,0,8,0,0,0,0.3,
+anshul kamboj,CSK,AR,0.30,3.40,anshul kamboj,100.0,anshul kamboj,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,3.4
+arshad khan,GT,AR,0.30,1.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,1.3
+darshan nalkande,DC,AR,0.30,0.30,darshan nalkande,100.0,darshan nalkande,2023.0,1,0,0,0,0.00,1,0.00,0,0,0,0,0,0,1,24,44,1,1/44,44,11,24,0,0,0.3,0.3
+suyash prabhudessai,-,AR,0.30,TBA,suyash s prabhudessai,95.0,suyash s prabhudessai,2023.0,5,0,35,19,8.75,29,120.69,0,0,1,2,5,0,5,0,0,0,0,0,0,0,0,0,0.3,
+anukul roy,KKR,AR,0.30,0.40,anukul roy,100.0,anukul roy,2023.0,4,2,23,13*,11.5,19,121.05,0,0,3,0,4,0,4,48,65,3,2/19,21.67,8.13,16,0,0,0.3,0.4
+swapnil singh,RCB,AR,0.30,0.50,swapnil singh,100.0,swapnil singh,2023.0,2,1,2,2*,0,4,50,0,0,0,0,0,0,2,12,18,0,0/7,0,9,0,0,0,0.3,0.5
+sanvir singh,-,AR,0.30,TBA,sanvir singh,100.0,sanvir singh,2023.0,2,1,11,7,11,9,122.22,0,0,1,1,0,0,2,0,0,0,0,0,0,0,0,0,0.3,
+aravelly avanish,-,BAT,0.30,Unsold,avanish rao aravelly,88.88888888888889,avanish rao aravelly,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,
+vansh bedi,CSK,BAT,0.30,0.55,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.55
+saurav chauhan,-,BAT,0.30,TBA,saurav chuahan,92.85714285714286,saurav chuahan,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,
+harvik desai,-,BAT,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+tom kohler-cadmore,-,BAT,0.50,TBA,tom kohler-cadmore,100.0,tom kohler-cadmore,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.5,
+kunal singh rathore,RR,BAT,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+br sharath,-,BAT,0.30,TBA,br sharath,100.0,br sharath,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,
+gurnoor brar,GT,BOWL,0.30,1.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,1.3
+mukesh choudhary,CSK,BOWL,0.30,0.30,mukesh choudhary,100.0,mukesh choudhary,2022.0,13,1,6,4,6,6,100,0,0,1,0,3,0,13,273,424,16,4/46,26.5,9.32,17.06,1,0,0.3,0.3
+sakib hussain,-,BOWL,0.30,Unsold,sakib hussain,100.0,sakib hussain,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,
+vidwath kaverappa,-,BOWL,0.30,Unsold,vidwath kaverappa,100.0,vidwath kaverappa,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,
+rajan kumar,-,BOWL,0.30,Unsold,rajan kumar,100.0,rajan kumar,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,
+sushant mishra,-,BOWL,0.30,TBA,sushant mishra,100.0,sushant mishra,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,
+arjun tendulkar,MI,BOWL,0.30,0.30,arjun tendulkar,100.0,arjun tendulkar,2023.0,4,0,13,13,13,9,144.44,0,0,0,1,0,0,4,59,92,3,1/9,30.67,9.36,19.67,0,0,0.3,0.3
+zeeshan ansari,SRH,BOWL,0.30,0.40,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.4
+prince choudhary,-,BOWL,0.30,Unsold,prince choudhary,100.0,prince choudhary,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,
+himanshu sharma,-,BOWL,0.30,TBA,himanshu sharma,100.0,himanshu sharma,2023.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,18,28,0,0/28,0,9.33,0,0,0,0.3,
+manimaran siddharth,LSG,BOWL,0.30,0.75,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.75
+digvesh singh,LSG,BOWL,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+prashant solanki,-,BOWL,0.30,Unsold,prashant solanki,100.0,prashant solanki,2022.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,36,38,2,2/20,19,6.33,18,0,0,0.3,
+jhathavedh subramanyan,-,BOWL,0.30,Unsold,jhathavedh subramanyan,100.0,jhathavedh subramanyan,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,
+finn allen,-,BAT,2.00,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+dewald brevis,-,BAT,0.75,Unsold,dewald brevis,100.0,dewald brevis,2024.0,1,0,46,46,46,38,121.05,0,0,2,3,0,0,1,0,0,0,0,0,0,0,0,0,0.75,
+ben duckett,-,BAT,2.00,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+manish pandey,KKR,BAT,0.75,0.75,manish pandey,100.0,manish pandey,2023.0,10,0,160,50,17.78,146,109.59,0,1,15,3,3,0,10,0,0,0,0,0,0,0,0,0,0.75,0.75
+rilee rossouw,-,BAT,2.00,TBA,rilee rossouw,100.0,rilee rossouw,2023.0,9,2,209,82*,29.86,141,148.23,0,1,17,11,3,0,9,0,0,0,0,0,0,0,0,0,2.0,
+sherfane rutherford,GT,BAT,1.50,2.60,sherfane rutherford,100.0,sherfane rutherford,2022.0,3,0,33,28,16.5,50,66,0,0,1,1,0,0,3,0,0,0,0,0,0,0,0,0,1.5,2.6
+ashton turner,-,BAT,1.00,TBA,ashton turner,100.0,ashton turner,2019.0,0,0,0,0,0,0,0,0,0,0,0,0,0,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,1.0,
+james vince,-,BAT,2.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+shahbaz ahmed,LSG,AR,1.00,2.40,shahbaz ahamad,88.88888888888889,shahbaz ahamad,2024.0,1,0,16,16,16,5,320,0,0,1,2,0,0,1,6,14,0,0/14,0,14,0,0,0,1.0,2.4
+moeen ali,KKR,AR,2.00,2.00,moeen ali,100.0,moeen ali,2023.0,15,3,124,23,17.71,91,136.26,0,0,12,6,4,0,15,156,195,9,4/26,21.67,7.5,17.33,1,0,2.0,2.0
+tim david,RCB,AR,2.00,3.00,tim david,100.0,tim david,2024.0,1,0,11,11,11,10,110,0,0,1,0,0,0,1,0,0,0,0,0,0,0,0,0,2.0,3.0
+deepak hooda,CSK,AR,0.75,1.70,deepak hooda,100.0,deepak hooda,2024.0,1,0,26,26,26,13,200,0,0,2,2,1,0,1,0,0,0,0,0,0,0,0,0,0.75,1.7
+will jacks,MI,AR,2.00,5.25,will jacks,100.0,will jacks,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,2.0,5.25
+azmatullah omarzai,PBKS,AR,1.50,2.40,azmatullah omarzai,100.0,azmatullah omarzai,2024.0,1,0,17,17,17,11,154.55,0,0,1,1,0,0,2,36,57,2,2/27,28.5,9.5,18,0,0,1.5,2.4
+sai kishore,GT,AR,0.75,2.00,sai kishore,100.0,sai kishore,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,42,52,2,1/24,26,7.43,21,0,0,0.75,2.0
+romario shepherd,RCB,AR,1.50,1.50,romario shepherd,100.0,romario shepherd,2023.0,1,0,0,0,0,1,0,0,0,0,0,0,0,1,0,0,0,0,0,0,0,0,0,1.5,1.5
+tom banton,-,BAT,2.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+sam billings,-,BAT,1.50,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.5,
+jordan cox,-,BAT,1.25,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.25,
+ben mcdermott,-,BAT,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+kusal mendis,-,BAT,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+kusal perera,-,BAT,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+josh philippe,-,BAT,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+tim seifert,-,BAT,1.25,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.25,
+nandre burger,-,BOWL,1.25,TBA,nandre burger,100.0,nandre burger,2024.0,1,0,0,0,0,0,0,0,0,0,0,1,0,1,18,30,1,1/30,30,10,18,0,0,1.25,
+spencer johnson,KKR,BOWL,2.00,2.80,spencer johnson,100.0,spencer johnson,2024.0,1,0,0,0,0,0,0,0,0,0,0,1,0,2,30,52,3,2/25,17.33,10.4,10,0,0,2.0,2.8
+umran malik,KKR,BOWL,0.75,0.75,umran malik,100.0,umran malik,2023.0,8,1,19,19*,19,8,237.5,0,0,1,2,1,0,8,120,217,5,2/32,43.4,10.85,24,0,0,0.75,0.75
+mustafizur rahman,-,BOWL,2.00,Unsold,mustafizur rahman,100.0,mustafizur rahman,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,24,29,4,4/29,7.25,7.25,6.00,1,0,2.0,
+ishant sharma,GT,BOWL,0.75,0.75,ishant sharma,100.0,ishant sharma,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,12,16,1,1/16,16.00,8,12.00,0,0,0.75,0.75
+nuwan thushara,RCB,BOWL,0.75,1.60,nuwan thushara,100.0,nuwan thushara,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.75,1.6
+naveen-ul-haq,-,BOWL,2.00,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+jaydev unadkat,SRH,BOWL,1.00,1.00,jaydev unadkat,100.0,jaydev unadkat,2023.0,3,0,9,9,9,7,128.57,0,0,1,0,0,0,3,48,92,0,0/26,0,11.5,0,0,0,1.0,1.0
+umesh yadav,-,BOWL,2.00,Unsold,umesh yadav,100.0,umesh yadav,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,2,30,58,2,2/31,29.00,11.6,15.00,0,0,2.0,
+rishad hossain,-,BOWL,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+zahir khan,-,BOWL,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+nqabayomzi peter,-,BOWL,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+tanveer sangha,-,BOWL,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+tabraiz shamsi,-,BOWL,2.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+jeffrey vandersay,-,BOWL,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+sachin baby,SRH,BAT,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+priyam garg,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+harnoor singh,PBKS,BAT,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+r smaran,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+shashwat rawat,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+c andre siddarth,CSK,BAT,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+avneesh sudha,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+apoorv wankhade,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+yudhvir singh,RR,AR,0.30,0.35,yudhvir singh,100.0,yudhvir singh,2023.0,3,0,1,1,0.5,2,50,0,0,0,0,0,0,3,48,70,3,2/19,23.33,8.75,16,0,0,0.3,0.35
+rishi dhawan,-,AR,0.30,Unsold,rishi dhawan,100.0,rishi dhawan,2023.0,6,1,20,19,10,12,166.67,0,0,1,1,3,0,6,42,60,1,1/20,60,8.57,42,0,0,0.3,
+rajvardhan hangargekar,LSG,AR,0.30,0.30,rajvardhan hangargekar,100.0,rajvardhan hangargekar,2023.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,36,60,3,3/36,20,10,12,0,0,0.3,0.3
+tanush kotian,-,AR,0.30,Unsold,tanush kotian,100.0,tanush kotian,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,
+arshin kulkarni,LSG,AR,0.30,0.30,arshin kulkarni,100.0,arshin kulkarni,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.3
+shams mulani,-,AR,0.30,TBA,shams mulani,100.0,shams mulani,2024.0,1,1,1,1*,0,1,100,0,0,0,0,0,0,1,18,24,0,0/24,0,8,0,0,0,0.3,
+shivam singh,-,AR,0.30,Unsold,shivam singh,100.0,shivam singh,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,
+lalit yadav,-,AR,0.30,TBA,lalit yadav,100.0,lalit yadav,2023.0,6,1,66,38,13.2,59,111.86,0,0,8,0,5,0,6,78,118,2,1/29,59,9.08,39,0,0,0.3,
+mohammed azharuddeen,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+lr chethan,-,BAT,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+aryaman singh,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+urvil patel,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+sanskar rawat,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+bipin saurabh,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+tanay thyagarajan,-,BAT,0.30,TBA,tanay thyagarajann,97.14285714285714,tanay thyagarajann,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,
+money grewal,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+ashwani kumar,MI,BOWL,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+ishan porel,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+abhilash shetty,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+akash singh,LSG,BOWL,0.30,0.30,akash singh,100.0,akash singh,2023.0,6,0,0,0,0,0,0,0,0,0,0,1,0,6,114,188,5,2/40,37.60,9.89,22.80,0,0,0.3,0.3
+akash singh,LSG,BOWL,0.30,0.30,akash singh,100.0,akash singh,2023.0,6,0,0,0,0,0,0,0,0,0,0,1,0,6,114,188,5,2/40,37.60,9.89,22.80,0,0,0.3,0.3
+gurjapneet singh,CSK,BOWL,0.30,2.20,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,2.2
+basil thampi,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+murugan ashwin,-,BOWL,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+shreyas chavan,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+chintal gandhi,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+raghav goyal,-,BOWL,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+jagadeesha suchith,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+roshan waghsare,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+bailapudi yeswanth,-,BOWL,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+sediqullah atal,-,BAT,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+matthew breetzke,LSG,BAT,0.75,0.75,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,0.75
+mark chapman,-,BAT,1.50,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.5,
+brandon king,-,BAT,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+evin lewis,-,BAT,2.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+pathum nissanka,-,BAT,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+bhanuka rajapaksa,-,BAT,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+steven smith,-,BAT,2.00,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+gus atkinson,-,AR,2.00,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+tom curran,-,AR,2.00,TBA,tom curran,100.0,tom curran,2021.0,3,1,21,21,21,17,123.52,0,0,2,0,0,0,3,68,104,4,3/29,26,9.17,17,0,0,2.0,
+krishnappa gowtham,-,AR,1.00,TBA,krishnappa gowtham,100.0,krishnappa gowtham,2023.0,7,3,61,23,15.25,37,164.86,0,0,2,5,6,0,7,96,118,3,1/10,39.33,7.38,32,0,0,1.0,
+mohammad nabi,-,AR,1.50,TBA,mohammad nabi,100.0,mohammad nabi,2021.0,3,0,34,17,11.33,20,170,0,0,3,2,5,0,3,48,86,2,2/32,43.00,10.75,24.00,0,0,1.5,
+gulbadin naib,-,AR,1.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,
+sikandar raza,-,AR,1.25,Unsold,sikandar raza,100.0,sikandar raza,2023.0,7,2,139,57,27.8,98,141.84,0,1,10,6,5,0,7,72,119,3,1/19,39.67,9.92,24,0,0,1.25,
+mitchell santner,MI,AR,2.00,2.00,mitchell santner,100.0,mitchell santner,2023.0,3,2,2,1*,0,4,50,0,0,0,0,1,0,3,72,81,3,2/28,27,6.75,24,0,0,2.0,2.0
+jayant yadav,GT,AR,0.75,0.75,jayant yadav,100.0,jayant yadav,2023.0,1,0,0,0,0,0,0,0,0,0,0,2,0,1,24,26,0,0/26,0,6.5,0,0,0,0.75,0.75
+johnson charles,-,BAT,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+litton das,-,BAT,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+andre fletcher,-,BAT,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+tom latham,-,BAT,1.50,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.5,
+ollie pope,-,BAT,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+kyle verreynne,-,BAT,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+fazalhaq farooqi,RR,BOWL,2.00,2.00,fazalhaq farooqi,100.0,fazalhaq farooqi,2023.0,4,1,1,1*,0,5,20,0,0,0,0,1,0,4,80,117,4,2/41,29.25,8.78,20,0,0,2.0,2.0
+richard gleeson,-,BOWL,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+matt henry,-,BOWL,2.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+alzarri joseph,-,BOWL,2.00,Unsold,alzarri joseph,100.0,alzarri joseph,2024.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,46,81,1,1/43,81,10.57,46,0,0,2.0,
+kwena maphaka,RR,BOWL,0.75,1.50,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,1.5
+kuldeep sen,PBKS,BOWL,0.75,0.80,kuldeep sen,100.0,kuldeep sen,2023.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,18,28,0,0/8,0,9.33,0,0,0,0.75,0.8
+reece topley,MI,BOWL,0.75,0.75,reece topley,100.0,reece topley,2023.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,12,14,1,1/14,14,7,12,0,0,0.75,0.75
+lizaad williams,MI,BOWL,0.75,0.75,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,0.75
+luke wood,-,BOWL,0.75,Unsold,luke wood,100.0,luke wood,2024.0,1,0,0,0,0,0,0,0,0,0,0,0,0,1,12,25,0,0/25,0,12.5,0,0,0,0.75,
+sachin dhas,-,BAT,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+leus du plooy,-,BAT,0.50,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.5,
+ashwin hebbar,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+rohan  kunnummal,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+ayush pandey,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+akshat raghuwanshi,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+shoun roger,-,BAT,0.40,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.4,
+virat singh,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+priyansh arya,PBKS,AR,0.30,3.80,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,3.8
+manoj bhandage,RCB,AR,0.30,0.30,manoj bhandage,100.0,manoj bhandage,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.3
+praveen dubey,PBKS,AR,0.30,0.30,pravin dubey,88.0,pravin dubey,2023.0,1,0,16,16,16,20,80,0,0,2,0,0,0,1,18,19,1,1/19,19.00,6.33,18.00,0,0,0.3,0.3
+ajay mandal,DC,AR,0.30,0.30,ajay mandal,100.0,ajay mandal,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,0.3
+prerak mankad,-,AR,0.30,TBA,prerak mankad,100.0,prerak mankad,2023.0,5,2,93,64*,31.00,72,129.17,0,1,12,2,5,0,5,0,0,0,0,0,0,0,0,0,0.3,
+vipraj nigam,DC,AR,0.30,0.50,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.5
+vicky ostwal,-,AR,0.30,TBA,vicky ostwal,100.0,vicky ostwal,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,
+shivalik sharma,-,AR,0.30,Unsold,shivalik sharma,100.0,shivalik sharma,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,
+salil arora,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+dinesh bana,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+guruswamy ajitesh,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+narayan jagadeesan,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+krishnan shrijith,MI,BAT,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+michael pepper,-,BAT,0.50,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.5,
+vishnu solanki,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+km asif,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+akhil chaudhary,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+himanshu chauhan,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+arpit guleria,-,BOWL,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+saranu nishanth,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+kuldip yadav,-,BOWL,0.30,TBA,kuldeep yadav,88.0,kuldeep yadav,2024.0,1,0,1,1,1,2,50,0,0,0,0,0,0,1,24,20,2,2/20,10,5,12,0,0,0.3,
+prithvi raj,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+shubham agarwal,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+jasinder singh,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+jasmer dhankhar,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+pulkit narang,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+saumy pandey,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+mohit rathee,RCB,BOWL,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+himanshu singh,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+himanshu singh,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+towhid hridoy,-,BAT,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+mikyle louis,-,BAT,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+harry tector,-,BAT,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+rassie van der dussen,-,BAT,2.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+will young,-,BAT,1.25,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.25,
+najibullah zadran,-,BAT,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+ibrahim zadran,-,BAT,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+sean abbott,-,AR,2.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+jacob bethell,RCB,AR,1.25,2.60,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.25,2.6
+brydon carse,SRH,AR,1.00,1.00,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0
+aaron hardie,PBKS,AR,1.25,1.25,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.25,1.25
+sarfaraz khan,-,AR,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+kyle mayers,-,AR,1.50,Unsold,kyle mayers,100.0,kyle mayers,2023.0,13,0,379,73,29.15,263,144.11,0,4,38,22,2,0,13,42,59,0,0/4,0,8.43,0,0,0,1.5,
+kamindu mendis,SRH,AR,0.75,0.75,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,0.75
+matthew short,-,AR,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+jason behrendorff,-,BOWL,1.50,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.5,
+dushmantha chameera,DC,BOWL,0.75,0.75,dushmantha chameera,100.0,dushmantha chameera,2022.0,12,4,43,17,10.75,28,153.57,0,0,3,3,2,0,12,264,384,9,2/17,42.67,8.73,29.33,0,0,0.75,0.75
+nathan ellis,CSK,BOWL,1.25,2.00,nathan ellis,100.0,nathan ellis,2023.0,10,0,1,1,0.5,7,14.29,0,0,0,0,2,0,10,228,339,13,4/30,26.08,8.92,17.54,1,0,1.25,2.0
+shamar joseph,LSG,BOWL,0.75,0.75,shamar joseph,100.0,shamar joseph,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.75,0.75
+josh little,-,BOWL,0.75,TBA,joshua little,91.66666666666666,joshua little,2023.0,10,0,0,0,0,0,0,0,0,0,0,5,0,10,204,294,7,2/25,42,8.65,29.14,0,0,0.75,
+shivam mavi,-,BOWL,0.75,Unsold,shivam mavi,100.0,shivam mavi,2022.0,6,1,3,2,1.5,7,42.86,0,0,0,0,4,0,6,132,227,5,1/33,45.4,10.32,26.4,0,0,0.75,
+jhye richardson,-,BOWL,1.50,TBA,jhye richardson,100.0,jhye richardson,2021.0,3,0,15,15,7.5,24,62.5,0,0,2,0,1,0,3,66,117,3,2/41,39,10.63,22,0,0,1.5,
+navdeep saini,-,BOWL,0.75,Unsold,navdeep saini,100.0,navdeep saini,2023.0,2,0,0,0,0,0,0,0,0,0,0,0,0,2,36,74,3,3/40,24.67,12.33,12.00,0,0,0.75,
+tanmay agarwal,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+amandeep khare,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+ayush mhatre,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+salman nizar,-,BAT,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+aniket verma,SRH,BAT,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+sumeet verma,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+manan vohra,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+samarth vyas,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+raj bawa,MI,AR,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+emanjot singh chahal,-,AR,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+musheer khan,PBKS,AR,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+manvanth kumar,DC,AR,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+mayank rawat,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+suryansh shedge,PBKS,AR,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+hrithik shokeen,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+sonu yadav,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+rithik easwaran,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+anmol malhotra,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+pradosh ranjan paul,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+karteek sharma,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+akash singh,-,BAT,0.30,TBA,akash singh,100.0,akash singh,2023.0,6,0,0,0,0,0,0,0,0,0,0,1,0,6,114,188,5,2/40,37.60,9.89,22.80,0,0,0.3,
+akash singh,-,BAT,0.30,TBA,akash singh,100.0,akash singh,2023.0,6,0,0,0,0,0,0,0,0,0,0,1,0,6,114,188,5,2/40,37.60,9.89,22.80,0,0,0.3,
+tejasvi singh,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+siddarth yadav,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+saurabh dubey,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+aaqib khan,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+kulwant khejroliya,GT,BOWL,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+ankit rajpoot,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+divesh sharma,-,BOWL,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+naman tiwari,-,BOWL,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+prince yadav,LSG,BOWL,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+kunal singh chibb,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+yuvraj chudasama,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+deepak devadiga,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+ramesh prasad,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+shivam shukla,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+himanshu singh,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+himanshu singh,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+tejpreet singh,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+qais ahmad,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+charith asalanka,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+michael bracewell,-,AR,1.50,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.5,
+gudakesh motie,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+dan mousley,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+jamie overton,CSK,AR,1.50,1.50,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.5,1.5
+dunith wellalage,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+ottneil baartman,-,BOWL,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+xavier bartlett,PBKS,BOWL,0.75,0.80,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,0.8
+dilshan madushanka,-,BOWL,0.75,Unsold,dilshan madushanka,100.0,dilshan madushanka,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.75,
+adam milne,-,BOWL,2.00,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+lungi ngidi,RCB,BOWL,1.00,1.00,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,1.0
+william o’rourke,-,BOWL,1.50,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.5,
+chetan sakariya,-,BOWL,0.75,Unsold,chetan sakariya,100.0,chetan sakariya,2023.0,2,1,4,4,4.00,6,66.67,0,0,1,0,0,0,2,48,89,3,2/53,29.67,11.13,16,0,0,0.75,
+sandeep warrier,-,BOWL,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+musaif ajaz,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+agni chopra,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+abhimanyu easwaran,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+sudip kumar gharami,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+shubham khajuria,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+akhil rawat,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+prateek yadav,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+abdul basith,-,AR,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+kc cariappa,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+yuvraj chaudhary,LSG,AR,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+aman khan,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+sumit kumar,-,AR,0.30,TBA,sumit kumar,100.0,sumit kumar,2024.0,1,0,2,2,2,9,22.22,0,0,0,0,0,0,1,8,19,0,0/19,0,14.25,0,0,0,0.3,
+kamlesh nagarkoti,CSK,AR,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+hardik raj,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+harsh tyagi,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+m ajnas,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+unmukt chand,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+tejasvi dahiya,-,BAT,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+sumit ghadigaonkar,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+baba indrajith,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+muhammed adnan khan,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+bhagmender lather,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+baltej singh,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+ali khan,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+ravi kumar,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+vineet panwar,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+vidyadhar patil,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+aaradhya shukla,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+abhinandan singh,RCB,BOWL,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+cooper connolly,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+dushan hemantha,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+jason holder,-,AR,2.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+karim janat,GT,AR,0.75,0.75,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,0.75
+james neesham,-,AR,1.50,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.5,
+daniel sams,-,AR,1.50,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.5,
+will sutherland,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+taskin ahmed,-,BOWL,1.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,
+ben dwarshuis,-,BOWL,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+obed mccoy,-,BOWL,1.25,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.25,
+riley meredith,-,BOWL,1.50,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.5,
+lance morris,-,BOWL,1.25,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.25,
+olly stone,-,BOWL,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+daniel worrall,-,BOWL,1.50,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.5,
+pyla avinash,PBKS,BAT,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+kiran chormale,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+ashish dahariya,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+tushar raheja,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+sarthak ranjan,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+abhijeet tomar,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+krish bhagat,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+sohraab dhaliwal,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+harsh dubey,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+ramakrishna ghosh,CSK,AR,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+raj limbani,-,AR,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+ninad rathva,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+vivrant sharma,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+shiva singh,-,AR,0.30,Unsold,shivam singh,95.65217391304348,shivam singh,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,
+sayed irfan aftab,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+anirudh chowdhary,-,BOWL,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+siddarth kaul,-,BOWL,0.40,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.4,
+prashant painkra,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+satyanarayana raju,MI,BOWL,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+yeddala reddy,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+zakary foulkes,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+chris green,-,AR,1.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,
+shakib al hasan,-,AR,1.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,
+mehidy hasan miraz,-,AR,1.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,
+wiaan mulder,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+dwaine pretorius,-,AR,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+dasun shanaka,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+shoriful islam,-,BOWL,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+blessing muzarabani,-,BOWL,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+matthew potts,-,BOWL,1.50,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.5,
+tanzim hasan sakib,-,BOWL,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+ben sears,-,BOWL,1.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,
+tim southee,-,BOWL,1.50,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.5,
+john turner,-,BOWL,1.50,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.5,
+joshua brown,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+oliver davies,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+bevon jacobs,MI,BAT,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+atharva kale,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+abhishek nair,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+vishwanath singh,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+lone nasir,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+brandon mcmullen,-,AR,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+sudhesan midhun,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+abid mushtaq,-,AR,0.30,TBA,abid mushtaq,100.0,abid mushtaq,,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,No stats,0.3,
+mahesh pithiya,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+maramreddy reddy,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+atit sheth,-,AR,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+jonty sidhu,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+mohit avasthi,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+faridoon dawoodzai,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+praful hinge,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+pankaj jaswal,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+vijay kumar,-,BOWL,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+ashok sharma,RR,BOWL,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+mujtaba yousuf,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+ashton agar,-,AR,1.25,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.25,
+roston chase,-,AR,0.75,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+junior dala,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+mahedi hasan,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+nangeyalia kharote,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+dan lawrence,-,AR,1.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,
+nathan smith,-,AR,1.00,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,
+james anderson,-,BOWL,1.25,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.25,
+kyle jamieson,-,BOWL,1.50,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.5,
+chris jordan,-,BOWL,2.00,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+hasan mahmud,-,BOWL,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+tymal mills,-,BOWL,2.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,
+david payne,-,BOWL,1.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,
+nahid rana,-,BOWL,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+prayas ray barman,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+jafar jamal,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+ayaz khan,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+kaushik maity,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+rituraj sharma,-,BAT,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+vaibhav suryavanshi,RR,BAT,0.30,1.10,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,1.1
+kartik chadha,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+writtick chatterjee,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+prerit dutta,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+rajneesh gurbani,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+shubhang hegde,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+saransh jain,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+ripal patel,-,AR,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+akash vasisht,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+anirudh kanwar,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+shubham kapse,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+atif mushtaq,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+dipesh parwani,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+manish reddy,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+chetan sharma,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+avinash singh,-,BOWL,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+alick athanaze,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+hilton cartwright,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+dominic drakes,-,AR,1.25,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.25,
+daryn dupavillon,-,BOWL,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+matthew forde,-,AR,1.25,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.25,
+patrick kruger,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+lahiru kumara,-,BOWL,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+michael neser,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+richard ngarava,-,BOWL,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+wayne parnell,-,BOWL,1.00,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.0,
+keemo paul,-,AR,1.25,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,1.25,
+odean smith,-,AR,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+andrew tye,-,BOWL,0.75,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.75,
+ajay ahlawat,-,AR,0.40,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.4,
+corbin bosch,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+mayank gusain,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+mukhtar hussain,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+girinath reddy,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+jalaj saxena,-,AR,0.40,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.4,
+yajas sharma,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+sanjay yadav,-,AR,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+vishal godara,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+eshan malinga,SRH,BOWL,0.30,1.20,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,1.2
+samarth nagaraj,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+abhishek saini,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+dumindu sewmina,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+pradyuman singh,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+vasu vats,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+umang kumar,-,AR,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+mohamed ali,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+atharva ankolekar,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+vaisakh chandran,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+auqib nabi,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+rohit rayudu,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+uday saharan,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+ayush vartak,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+baba aparajith,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+sumit beniwal,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+nishunk birla,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+digvijay deshmukh,-,AR,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+lakshay jain,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+duan jansen,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+kritagya singh,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+p vignesh,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+sabhay chadha,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+benny howell,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+hemanth kumar,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+rohan rana,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+bharat sharma,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+pratham singh,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+tripurana vijay,DC,AR,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+ravi kumar yadav,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+arjun azad,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+abhay choudhary,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+gaurav gambhir,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+shubham garhwal,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+tejasvi jaiswal,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+sairaj patil,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+madhav tiwari,DC,AR,0.30,0.40,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.4
+kamal tripathi,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+prashant chauhan,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+yash dabas,-,AR,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+dhruv kaushik,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+khrievitso kense,-,AR,0.30,Unsold,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+akash parkar,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+vignesh puthur,MI,AR,0.30,0.30,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,0.3
+tripuresh singh,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+vijay yadav,-,AR,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+jofra archer,RR,BOWL,2.00,12.50,,,,,,,,,,,,,,,,,,,,,,,,,,,,2.0,12.5
+saurabh netravalkar,-,BOWL,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+hardik tamore,-,WK,0.30,TBA,,,,,,,,,,,,,,,,,,,,,,,,,,,,0.3,
+daryl mitchell,-,AR,2.00,Unsold,daryl mitchell,100.0,daryl mitchell,2024.0,2,1,30,22,30,26,115.38,0,0,1,2,0,0,2,0,0,0,0,0,0,0,0,0,2.0,
+daryl mitchell,-,AR,2.00,Unsold,daryl mitchell,100.0,daryl mitchell,2024.0,2,1,30,22,30,26,115.38,0,0,1,2,0,0,2,0,0,0,0,0,0,0,0,0,2.0,

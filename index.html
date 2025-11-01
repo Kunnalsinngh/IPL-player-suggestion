@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CrickScout - Player Recommendation</title>
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #0a0a0a;
+      color: white;
+      text-align: center;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      margin: 60px auto;
+      background: #1a1a1a;
+      border-radius: 15px;
+      padding: 40px;
+      width: 400px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.4);
+    }
+
+    input, select, button {
+      width: 90%;
+      padding: 10px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+
+    button {
+      background-color: #007bff;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #0056b3;
+    }
+
+    h2 {
+      color: #ffdd57;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>🏏 CrickScout - Player Recommender</h2>
+    <form action="process.php" method="post">
+      <label>💰 Enter your budget (in Lakh ₹):</label><br>
+      <input type="number" name="budget" required step="0.1"><br>
+
+      <label>🧢 Select Role:</label><br>
+      <select name="role" required>
+        <option value="Batsman">Batsman</option>
+        <option value="Bowler">Bowler</option>
+        <option value="All-Rounder">All-Rounder</option>
+      </select><br><br>
+
+      <button type="submit">Get Recommendations</button>
+    </form>
+  </div>
+</body>
+</html>
